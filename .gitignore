@@ -3,8 +3,39 @@ wireframes/
 SITE-REFERENCE.md
 CONTENT-MAP.md
 CONTENT-GUIDELINES.md
+CONTENT-GUIDELINES.docx
+FEATURE-REFERENCE.docx
+Competitor website analysis SEO, AEO and tone of voice.docx
 website-content-seo-system.md
 Marketing  copy for the website.docx
+OSO_Content_Plan_Prioritised.xlsx
+OSO_Content_Plan_Prioritised_with_types.xlsx
+OSO_2_Week_Plan.xlsx
+Founder Photos/
+Screen illustrations, reels, templates and captions/
+Social Media research /
+reference/
+OSO_Content_Plan_Dec2026_Jan2027.xlsx
+files.zip
+files/
+oso-screens-style-a-3x_5.zip
+oso-screens-style-a-3x_5/
+marketing images/
+oso-illustrations-reference.html
+oso-website-copy-handover.md
+Privacy notices  copy/
+Privacy notices /
+
+# Content automation — drafts, archive and secrets, never published
+drafts/
+OSO published marketing content/
+automation/.env
+automation/*.env
+automation/__pycache__/
+automation/logs/
+automation/venv/
+automation/slack_tracking.json
+.main-worktree/
 
 # macOS
 .DS_Store
