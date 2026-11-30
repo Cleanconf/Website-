@@ -1,7 +1,7 @@
 window.DASHBOARD_DATA = {
   "meta": {
-    "todayLabel": "Friday 27/11/2026",
-    "yesterdayLabel": "Thursday 26/11/2026",
+    "todayLabel": "Monday 30/11/2026",
+    "yesterdayLabel": "Sunday 29/11/2026",
     "runUsage": {
       "claudeCalls": 0
     }
@@ -10,26 +10,26 @@ window.DASHBOARD_DATA = {
     "today": {
       "newTrial": {
         "v": 0,
-        "d1": 0,
+        "d1": null,
         "d7": null
       },
       "newPaid": {
         "v": 0,
-        "d1": 0,
+        "d1": null,
         "d7": null
       },
       "revenue": {
         "v": 0.0,
-        "d1": 0.0,
+        "d1": null,
         "d7": null
       },
       "failedPayments": {
         "v": 0,
-        "d1": 0,
+        "d1": null,
         "d7": null
       },
       "followersGained": {
-        "v": 1,
+        "v": null,
         "d1": null,
         "d7": null
       }
@@ -39,7 +39,7 @@ window.DASHBOARD_DATA = {
       "status": "watch",
       "revenue": {
         "week": {
-          "cur": 0.0,
+          "cur": null,
           "prev": null
         },
         "month": {
@@ -49,7 +49,7 @@ window.DASHBOARD_DATA = {
       },
       "newTrial": {
         "week": {
-          "cur": 0,
+          "cur": null,
           "prev": null
         },
         "month": {
@@ -59,7 +59,7 @@ window.DASHBOARD_DATA = {
       },
       "newPaid": {
         "week": {
-          "cur": 1,
+          "cur": null,
           "prev": null
         },
         "month": {
@@ -85,9 +85,11 @@ window.DASHBOARD_DATA = {
           "23",
           "24",
           "25",
-          "26"
+          "26",
+          "29"
         ],
         "values": [
+          0,
           0,
           0,
           0,
@@ -100,7 +102,7 @@ window.DASHBOARD_DATA = {
       "status": "watch",
       "churn": {
         "week": {
-          "cur": 0,
+          "cur": null,
           "prev": null
         },
         "month": {
@@ -110,7 +112,7 @@ window.DASHBOARD_DATA = {
       },
       "failedPayments": {
         "week": {
-          "cur": 0,
+          "cur": null,
           "prev": null
         },
         "month": {
@@ -139,13 +141,13 @@ window.DASHBOARD_DATA = {
         },
         {
           "channel": "Instagram",
-          "total": 26,
+          "total": 29,
           "week": {
-            "cur": 26,
+            "cur": 29,
             "prev": null
           },
           "month": {
-            "cur": 26,
+            "cur": 29,
             "prev": null
           }
         }
@@ -161,7 +163,7 @@ window.DASHBOARD_DATA = {
   "social": {
     "today": {
       "igFollowersGained": {
-        "v": 1,
+        "v": null,
         "d1": null,
         "d7": null
       },
@@ -171,7 +173,7 @@ window.DASHBOARD_DATA = {
         "d7": null
       },
       "pageFollowersGained": {
-        "v": 0,
+        "v": null,
         "d1": null,
         "d7": null
       }
@@ -302,7 +304,7 @@ window.DASHBOARD_DATA = {
       "followers": {
         "now": 15,
         "vsYesterday": {
-          "from": 15,
+          "from": null,
           "to": 15
         },
         "vsLastWeek": {
@@ -317,14 +319,14 @@ window.DASHBOARD_DATA = {
       "status": "watch",
       "reason": "No Instagram post yesterday.",
       "followers": {
-        "now": 26,
+        "now": 29,
         "vsYesterday": {
-          "from": 25,
-          "to": 26
+          "from": null,
+          "to": 29
         },
         "vsLastWeek": {
           "from": null,
-          "to": 26
+          "to": 29
         }
       },
       "bestPost": null,
@@ -335,27 +337,27 @@ window.DASHBOARD_DATA = {
     "today": {
       "activeUsers": {
         "v": 0,
-        "d1": 0,
+        "d1": null,
         "d7": null
       },
       "tasksTickedDone": {
         "v": 0,
-        "d1": 0,
+        "d1": null,
         "d7": null
       },
       "paidTicks": {
         "v": 0,
-        "d1": 0,
+        "d1": null,
         "d7": null
       },
       "clientsAdded": {
         "v": 0,
-        "d1": 0,
+        "d1": null,
         "d7": null
       },
       "linaRemindersSent": {
         "v": 0,
-        "d1": 0,
+        "d1": null,
         "d7": null
       }
     },
