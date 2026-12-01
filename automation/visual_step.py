@@ -259,25 +259,41 @@ def render_carousel(date: str, slide_illustrations=None, default_illustration: s
         print(f"wrote {out_path}")
 
 
-def _organic_bubble(draw: ImageDraw.ImageDraw, box, fill):
-    """A soft, slightly irregular rounded speech-bubble shape (confirmed by
-    Lucy 25/11/2026) - replaces a plain rounded rectangle. A generous
-    rounded-rect base, with a few small overlapping circles near the edges
-    so the outline doesn't read as a perfectly uniform machine-drawn box."""
-    x0, y0, x1, y1 = box
-    w, h = x1 - x0, y1 - y0
-    radius = min(w, h) * 0.30
-    draw.rounded_rectangle([x0, y0, x1, y1], radius=radius, fill=fill)
-    bumps = [
-        (x0 + w * 0.10, y0 + h * 0.06, 0.085),
-        (x1 - w * 0.07, y0 + h * 0.18, 0.065),
-        (x0 + w * 0.05, y1 - h * 0.14, 0.075),
-        (x1 - w * 0.12, y1 - h * 0.05, 0.095),
-        (x0 + w * 0.45, y0 - h * 0.02, 0.05),
+def _organic_bubble(draw: ImageDraw.ImageDraw, lines, font, line_h: float, center_x: float, top_y: float, fill, pad_x: float = 44):
+    """A smooth speech-bubble that hugs each line of text individually
+    (replaces the old single rounded-rectangle sized to the longest line,
+    which Lucy flagged as wrong - 01/12/2026: the bubble should follow the
+    actual text shape, not float around it with a lot of spare padding).
+    No scalloped/bumpy edge (tried once, Lucy said smooth - 01/12/2026) -
+    just one rounded-rect "pill" per line, each sized to that line's own
+    width, with consecutive pills overlapping vertically so the union
+    reads as one continuous smooth blob even when line widths differ.
+
+    Returns (bbox, text_positions): bbox is the (x0, y0, x1, y1) the bubble
+    actually occupies, and text_positions is a list of (x, y) top-left draw
+    coordinates, one per line, already centred on center_x and vertically
+    centred inside that line's own pill - callers should draw each line at
+    its matching position rather than recomputing it independently, so the
+    text never drifts from the shape drawn around it."""
+    overlap_step = line_h * 0.78
+    boxes = []
+    y = top_y
+    for line in lines:
+        w = draw.textlength(line, font=font)
+        bw = w + pad_x * 2
+        bx = center_x - bw / 2
+        boxes.append((bx, y, bx + bw, y + line_h))
+        y += overlap_step
+
+    for (x0, y0, x1, y1) in boxes:
+        draw.rounded_rectangle([x0, y0, x1, y1], radius=(y1 - y0) / 2, fill=fill)
+
+    bbox = (min(b[0] for b in boxes), boxes[0][1], max(b[2] for b in boxes), boxes[-1][3])
+    text_positions = [
+        (center_x - draw.textlength(line, font=font) / 2, boxes[i][1] + (line_h - font.size) / 2 - 4)
+        for i, line in enumerate(lines)
     ]
-    for bx, by, scale in bumps:
-        br = min(w, h) * scale
-        draw.ellipse([bx - br, by - br, bx + br, by + br], fill=fill)
+    return bbox, text_positions
 
 
 def _render_caption_card(text: str, out_path: Path, is_cover: bool = False):
@@ -294,7 +310,7 @@ def _render_caption_card(text: str, out_path: Path, is_cover: bool = False):
     img = Image.new("RGBA", (REEL_W, REEL_H), (0, 0, 0, 0))
     draw = ImageDraw.Draw(img)
     max_w = REEL_W - 240
-    pad_x, pad_y = 60, 50
+    pad_y = 50
 
     font_size = 64
     while True:
@@ -306,8 +322,6 @@ def _render_caption_card(text: str, out_path: Path, is_cover: bool = False):
             break
         font_size -= 4  # shrink rather than grow down into the phone mock-up
 
-    box_w = max(draw.textlength(l, font=font) for l in lines) + pad_x * 2
-    box_x = (REEL_W - box_w) / 2
     if is_cover:
         box_y = min(
             max(COVER_SAFE_TOP, (REEL_H - box_h) / 2),
@@ -317,13 +331,9 @@ def _render_caption_card(text: str, out_path: Path, is_cover: bool = False):
         box_y = min(REEL_H * 0.05, PHONE_MOCKUP_TOP - 20 - box_h)
         box_y = max(20, box_y)
 
-    _organic_bubble(draw, [box_x, box_y, box_x + box_w, box_y + box_h], PALE_LILAC + (235,))
-
-    y = box_y + pad_y
-    for line in lines:
-        w = draw.textlength(line, font=font)
-        draw.text(((REEL_W - w) / 2, y), line, font=font, fill=DARK_PURPLE + (255,))
-        y += line_h
+    _, text_positions = _organic_bubble(draw, lines, font, line_h, REEL_W / 2, box_y, PALE_LILAC + (235,))
+    for (x, y), line in zip(text_positions, lines):
+        draw.text((x, y), line, font=font, fill=DARK_PURPLE + (255,))
 
     img.save(out_path)
 
@@ -421,7 +431,7 @@ def _render_photo_caption_frame(text: str, photo_path, out_path: Path):
     photo_bottom = py + new_h
 
     max_w = REEL_W - 240
-    pad_x, pad_y = 60, 50
+    pad_y = 50
     font_size = 56
     while True:
         font = _font(font_size, 600)
@@ -432,15 +442,10 @@ def _render_photo_caption_frame(text: str, photo_path, out_path: Path):
             break
         font_size -= 4
 
-    bubble_w = max(draw.textlength(l, font=font) for l in lines) + pad_x * 2
-    bubble_x = (REEL_W - bubble_w) / 2
     bubble_y = photo_bottom + 40
-    _organic_bubble(draw, [bubble_x, bubble_y, bubble_x + bubble_w, bubble_y + bubble_h], PALE_LILAC + (235,))
-    y = bubble_y + pad_y
-    for line in lines:
-        w = draw.textlength(line, font=font)
-        draw.text(((REEL_W - w) / 2, y), line, font=font, fill=DARK_PURPLE + (255,))
-        y += line_h
+    _, text_positions = _organic_bubble(draw, lines, font, line_h, REEL_W / 2, bubble_y, PALE_LILAC + (235,))
+    for (x, y), line in zip(text_positions, lines):
+        draw.text((x, y), line, font=font, fill=DARK_PURPLE + (255,))
 
     img.save(out_path)
 
