@@ -398,6 +398,109 @@ def make_solid_background(color=DARK_PURPLE, path: Path | None = None) -> Path:
     return path
 
 
+def _render_photo_caption_frame(text: str, photo_path, out_path: Path):
+    """Founder-intro layout: the photo contained (not cropped) in a box in
+    the upper frame, on the plain navy background, with the caption in a
+    lilac speech bubble below it - the inverse of the usual caption-above-
+    mock-up layout, for Reels built from a founder photo rather than an app
+    screen recording (01/12, 06/12). Paints its own opaque navy background,
+    so it works as a per-beat overlay the same way every other renderer
+    does, with no separate backdrop clip needed."""
+    img = Image.new("RGBA", (REEL_W, REEL_H), DARK_PURPLE + (255,))
+    draw = ImageDraw.Draw(img)
+
+    photo = Image.open(photo_path).convert("RGB")
+    box_w, box_h, box_x, box_y = REEL_W - 160, 950, 80, 120
+    scale = min(box_w / photo.width, box_h / photo.height)
+    new_w, new_h = int(photo.width * scale), int(photo.height * scale)
+    photo = photo.resize((new_w, new_h), Image.LANCZOS)
+    px, py = box_x + (box_w - new_w) // 2, box_y + (box_h - new_h) // 2
+    mask = Image.new("L", (new_w, new_h), 0)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, new_w, new_h], radius=40, fill=255)
+    img.paste(photo, (px, py), mask)
+    photo_bottom = py + new_h
+
+    max_w = REEL_W - 240
+    pad_x, pad_y = 60, 50
+    font_size = 56
+    while True:
+        font = _font(font_size, 600)
+        lines = _wrap_text(draw, text, font, max_w)
+        line_h = font.size + 18
+        bubble_h = line_h * len(lines) + pad_y * 2
+        if photo_bottom + 40 + bubble_h <= REEL_H - 60 or font_size <= 36:
+            break
+        font_size -= 4
+
+    bubble_w = max(draw.textlength(l, font=font) for l in lines) + pad_x * 2
+    bubble_x = (REEL_W - bubble_w) / 2
+    bubble_y = photo_bottom + 40
+    _organic_bubble(draw, [bubble_x, bubble_y, bubble_x + bubble_w, bubble_y + bubble_h], PALE_LILAC + (235,))
+    y = bubble_y + pad_y
+    for line in lines:
+        w = draw.textlength(line, font=font)
+        draw.text(((REEL_W - w) / 2, y), line, font=font, fill=DARK_PURPLE + (255,))
+        y += line_h
+
+    img.save(out_path)
+
+
+def build_founder_reel(date: str, cover_text: str, photo_path, beats_after_cover):
+    """A navy-background Reel with no clip and no screen recording at all -
+    opens on plain text (the cover, same safe-band styling as every other
+    Reel's hook), then from the next beat shows a founder photo contained
+    in the upper frame with each beat's own caption in a bubble below it.
+    Built for 01/12 and 06/12 - any future founder-intro post with this
+    same "navy card, then photo-plus-caption" structure can reuse it.
+
+    beats_after_cover: (start, end, text) tuples for every beat after the
+    cover - the cover itself runs from 0 to beats_after_cover[0][0].
+    """
+    draft_dir = REPO / "drafts" / date
+    out_path = draft_dir / "reel.mp4"
+    cover_end = beats_after_cover[0][0]
+    duration = beats_after_cover[-1][1]
+
+    bg_path = make_solid_background(DARK_PURPLE, draft_dir / "_solid_bg.png")
+
+    overlay_dir = draft_dir / "_tmp_overlays"
+    overlay_dir.mkdir(exist_ok=True)
+    cover_png = overlay_dir / "beat_00.png"
+    _render_caption_card(cover_text, cover_png, is_cover=True)
+    overlay_paths = [(0, cover_end, cover_png)]
+    for i, (start, end, text) in enumerate(beats_after_cover, start=1):
+        p = overlay_dir / f"beat_{i:02d}.png"
+        _render_photo_caption_frame(text, photo_path, p)
+        overlay_paths.append((start, end, p))
+
+    inputs = ["-loop", "1", "-i", str(bg_path)]
+    for _, _, p in overlay_paths:
+        inputs += ["-loop", "1", "-i", str(p)]
+
+    filters = [f"[0:v]scale={REEL_W}:{REEL_H},fps=25[bg]"]
+    last_label = "bg"
+    for idx, (start, end, _) in enumerate(overlay_paths):
+        input_idx = idx + 1
+        next_label = f"v{idx}"
+        filters.append(f"[{last_label}][{input_idx}:v]overlay=enable='between(t,{start},{end})'[{next_label}]")
+        last_label = next_label
+
+    cmd = [
+        "ffmpeg", "-y", *inputs,
+        "-t", str(duration),
+        "-filter_complex", ";".join(filters),
+        "-map", f"[{last_label}]",
+        "-c:v", "libx264", "-pix_fmt", "yuv420p", "-an",
+        str(out_path),
+    ]
+    subprocess.run(cmd, check=True)
+
+    for p in overlay_dir.glob("*.png"):
+        p.unlink()
+    overlay_dir.rmdir()
+    print(f"wrote {out_path}")
+
+
 def render_story_from_slide(date: str, slide_path: Path | None = None) -> Path:
     """Stories are 1080x1920 (9:16) - a carousel slide is 1080x1350 (4:5), so
     it doesn't fill the canvas. Pads the hook slide onto a brand-colour
