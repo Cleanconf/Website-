@@ -109,10 +109,12 @@ marketing. Use the aggregate pattern or a generic "some cleaners say..."
 framing instead, the same way a statistic needs a named *published* source
 (gov.uk, a report) rather than a private individual's words.
 
-**Which file is read:** `plan_reader.py` reads `OSO_2_Week_Plan.xlsx` inside
+**Which file is read:** for any date from 01/12/2026 on, `plan_reader.py`
+reads `OSO_Content_Plan_Dec2026_Jan2027.xlsx`; for anything before that, it
+reads the old `OSO_2_Week_Plan.xlsx` (see step 1 above). Both live inside
 this repo (`/Users/lucy/Website-/`). If Lucy says she's edited the plan and
-nothing changed, check she edited that copy. The older
-`OSO_Content_Plan_Prioritised.xlsx` is no longer the source for posts.
+nothing changed, check she edited the right one of those two copies. The
+older `OSO_Content_Plan_Prioritised.xlsx` is no longer the source for posts.
 
 ## 3. Hard rules (non-negotiable, from Lucy's brief and the guidelines)
 
