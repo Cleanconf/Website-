@@ -409,43 +409,48 @@ def make_solid_background(color=DARK_PURPLE, path: Path | None = None) -> Path:
 
 
 def _render_photo_caption_frame(text: str, photo_path, out_path: Path):
-    """Founder-intro layout: the photo contained (not cropped) in a box in
-    the upper frame, on the plain navy background, with the caption in a
-    lilac speech bubble below it - the inverse of the usual caption-above-
-    mock-up layout, for Reels built from a founder photo rather than an app
-    screen recording (01/12, 06/12). Paints its own opaque navy background,
-    so it works as a per-beat overlay the same way every other renderer
-    does, with no separate backdrop clip needed."""
+    """Founder-intro layout: the caption in a lilac speech bubble near the
+    top of the frame, with the photo contained (not cropped) in a box
+    below it, on the plain navy background - wording up, photo down (Lucy,
+    02/12/2026, swapped from the original photo-above/caption-below layout
+    after the first cut of 01/12's Reel). For Reels built from a founder
+    photo rather than an app screen recording (01/12, 06/12, 04/01). Paints
+    its own opaque navy background, so it works as a per-beat overlay the
+    same way every other renderer does, with no separate backdrop clip
+    needed."""
     img = Image.new("RGBA", (REEL_W, REEL_H), DARK_PURPLE + (255,))
     draw = ImageDraw.Draw(img)
-
-    photo = Image.open(photo_path).convert("RGB")
-    box_w, box_h, box_x, box_y = REEL_W - 160, 950, 80, 120
-    scale = min(box_w / photo.width, box_h / photo.height)
-    new_w, new_h = int(photo.width * scale), int(photo.height * scale)
-    photo = photo.resize((new_w, new_h), Image.LANCZOS)
-    px, py = box_x + (box_w - new_w) // 2, box_y + (box_h - new_h) // 2
-    mask = Image.new("L", (new_w, new_h), 0)
-    ImageDraw.Draw(mask).rounded_rectangle([0, 0, new_w, new_h], radius=40, fill=255)
-    img.paste(photo, (px, py), mask)
-    photo_bottom = py + new_h
 
     max_w = REEL_W - 240
     pad_y = 50
     font_size = 56
+    max_bubble_h = REEL_H * 0.4
     while True:
         font = _font(font_size, 600)
         lines = _wrap_text(draw, text, font, max_w)
         line_h = font.size + 18
         bubble_h = line_h * len(lines) + pad_y * 2
-        if photo_bottom + 40 + bubble_h <= REEL_H - 60 or font_size <= 36:
+        if bubble_h <= max_bubble_h or font_size <= 36:
             break
         font_size -= 4
 
-    bubble_y = photo_bottom + 40
-    _, text_positions = _organic_bubble(draw, lines, font, line_h, REEL_W / 2, bubble_y, PALE_LILAC + (235,))
+    bubble_y = 80
+    bbox, text_positions = _organic_bubble(draw, lines, font, line_h, REEL_W / 2, bubble_y, PALE_LILAC + (235,))
     for (x, y), line in zip(text_positions, lines):
         draw.text((x, y), line, font=font, fill=DARK_PURPLE + (255,))
+    bubble_bottom = bbox[3]
+
+    photo = Image.open(photo_path).convert("RGB")
+    box_x, box_y = 80, int(bubble_bottom + 40)
+    box_w, box_h = REEL_W - 160, REEL_H - 80 - box_y
+    scale = min(box_w / photo.width, box_h / photo.height)
+    new_w, new_h = int(photo.width * scale), int(photo.height * scale)
+    photo = photo.resize((new_w, new_h), Image.LANCZOS)
+    px = box_x + (box_w - new_w) // 2
+    py = box_y + (box_h - new_h) // 2
+    mask = Image.new("L", (new_w, new_h), 0)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, new_w, new_h], radius=40, fill=255)
+    img.paste(photo, (px, py), mask)
 
     img.save(out_path)
 
@@ -453,10 +458,10 @@ def _render_photo_caption_frame(text: str, photo_path, out_path: Path):
 def build_founder_reel(date: str, cover_text: str, photo_path, beats_after_cover):
     """A navy-background Reel with no clip and no screen recording at all -
     opens on plain text (the cover, same safe-band styling as every other
-    Reel's hook), then from the next beat shows a founder photo contained
-    in the upper frame with each beat's own caption in a bubble below it.
-    Built for 01/12 and 06/12 - any future founder-intro post with this
-    same "navy card, then photo-plus-caption" structure can reuse it.
+    Reel's hook), then from the next beat shows each beat's own caption in
+    a bubble near the top with the founder photo contained below it.
+    Built for 01/12, 06/12 and 04/01 - any future founder-intro post with
+    this same "navy card, then caption-plus-photo" structure can reuse it.
 
     beats_after_cover: (start, end, text) tuples for every beat after the
     cover - the cover itself runs from 0 to beats_after_cover[0][0].
