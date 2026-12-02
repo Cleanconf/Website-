@@ -122,6 +122,9 @@ def _rrect(d: ImageDraw.ImageDraw, box, fill=None, outline=None, width=1, radius
     d.rounded_rectangle(box, radius=radius, fill=fill, outline=outline, width=width)
 
 
+BUBBLE_LINE_OVERLAP = 0.78  # consecutive pills start this fraction of a line_h apart - matches visual_step.py
+
+
 def _organic_bubble(d: ImageDraw.ImageDraw, lines, font, line_h: float, center_x: float, top_y: float, fill, pad_x: float = 44):
     """Same technique as visual_step.py's caption bubble (kept as its own
     copy here since this template has no shared import with that module):
@@ -137,7 +140,7 @@ def _organic_bubble(d: ImageDraw.ImageDraw, lines, font, line_h: float, center_x
     Returns (bbox, text_positions) the same way visual_step.py's version
     does - text_positions is a list of (x, y) top-left draw coordinates,
     one per line, already centred on center_x."""
-    overlap_step = line_h * 0.78
+    overlap_step = line_h * BUBBLE_LINE_OVERLAP
     boxes = []
     y = top_y
     for line in lines:
@@ -158,6 +161,16 @@ def _organic_bubble(d: ImageDraw.ImageDraw, lines, font, line_h: float, center_x
     return bbox, text_positions
 
 
+def _bubble_height(line_h: float, n_lines: int) -> float:
+    """Same formula as visual_step.py's helper of the same name (no shared
+    import between the two modules) - the real height _organic_bubble()
+    occupies for n_lines, given its pills overlap by BUBBLE_LINE_OVERLAP
+    rather than stacking at the full line_h. Using a naive line_h * n_lines
+    here overestimates the height, which both shrinks the question font
+    more than it needs to and mis-centres the bubble vertically."""
+    return line_h + BUBBLE_LINE_OVERLAP * line_h * (n_lines - 1)
+
+
 def _fit_question_font(draw, text, box, start_size=46, min_size=28):
     w = box[2] - box[0] - 80
     size = start_size
@@ -165,7 +178,7 @@ def _fit_question_font(draw, text, box, start_size=46, min_size=28):
         f = _sized_font(_BALOO, size)
         lines = _wrap(draw, text, f, w)
         line_h = size * 1.25
-        if line_h * len(lines) <= (box[3] - box[1]) - 50:
+        if _bubble_height(line_h, len(lines)) <= (box[3] - box[1]) - 50:
             return f, lines
         size -= 2
     f = _sized_font(_BALOO, min_size)
@@ -281,7 +294,7 @@ def render_question_compare(data: dict, out_path: str | Path):
     # of how long the question is.
     f, lines = _fit_question_font(d, data["question"], HEADLINE_BOX)
     line_h = f.size * 1.25
-    top_y = (HEADLINE_BOX[1] + HEADLINE_BOX[3]) / 2 - (line_h * len(lines)) / 2
+    top_y = (HEADLINE_BOX[1] + HEADLINE_BOX[3]) / 2 - _bubble_height(line_h, len(lines)) / 2
     _, text_positions = _organic_bubble(d, lines, f, line_h, CANVAS / 2, top_y, PALE_LILAC)
     for (x, y), line in zip(text_positions, lines):
         d.text((x, y), line, font=f, fill=NAVY)

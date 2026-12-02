@@ -259,6 +259,22 @@ def render_carousel(date: str, slide_illustrations=None, default_illustration: s
         print(f"wrote {out_path}")
 
 
+BUBBLE_LINE_OVERLAP = 0.78  # consecutive pills start this fraction of a line_h apart
+
+
+def _bubble_height(line_h: float, n_lines: int) -> float:
+    """The real total height _organic_bubble() will occupy for n_lines of
+    text at this line height - pills overlap by BUBBLE_LINE_OVERLAP, so
+    this is noticeably shorter than a naive line_h * n_lines. Callers that
+    need to reserve space or decide a font size before actually drawing
+    the bubble (_render_caption_card, _render_photo_caption_frame) must use
+    this, not line_h * n_lines + padding - using the wrong, larger figure
+    was leaving a visible gap between the bubble and whatever sits below
+    it, and shrinking the font more than the text actually needed
+    (Lucy, 02/12/2026)."""
+    return line_h + BUBBLE_LINE_OVERLAP * line_h * (n_lines - 1)
+
+
 def _organic_bubble(draw: ImageDraw.ImageDraw, lines, font, line_h: float, center_x: float, top_y: float, fill, pad_x: float = 44):
     """A smooth speech-bubble that hugs each line of text individually
     (replaces the old single rounded-rectangle sized to the longest line,
@@ -275,7 +291,7 @@ def _organic_bubble(draw: ImageDraw.ImageDraw, lines, font, line_h: float, cente
     centred inside that line's own pill - callers should draw each line at
     its matching position rather than recomputing it independently, so the
     text never drifts from the shape drawn around it."""
-    overlap_step = line_h * 0.78
+    overlap_step = line_h * BUBBLE_LINE_OVERLAP
     boxes = []
     y = top_y
     for line in lines:
@@ -310,14 +326,13 @@ def _render_caption_card(text: str, out_path: Path, is_cover: bool = False):
     img = Image.new("RGBA", (REEL_W, REEL_H), (0, 0, 0, 0))
     draw = ImageDraw.Draw(img)
     max_w = REEL_W - 240
-    pad_y = 50
 
     font_size = 64
     while True:
         font = _font(font_size, 600)
         lines = _wrap_text(draw, text, font, max_w)
         line_h = font.size + 18
-        box_h = line_h * len(lines) + pad_y * 2
+        box_h = _bubble_height(line_h, len(lines))
         if is_cover or box_h <= PHONE_MOCKUP_TOP - 20 or font_size <= 36:
             break
         font_size -= 4  # shrink rather than grow down into the phone mock-up
@@ -328,8 +343,12 @@ def _render_caption_card(text: str, out_path: Path, is_cover: bool = False):
             COVER_SAFE_BOTTOM - box_h,
         )
     else:
-        box_y = min(REEL_H * 0.05, PHONE_MOCKUP_TOP - 20 - box_h)
-        box_y = max(20, box_y)
+        # Anchor to the phone mock-up's top, not the frame's top - the
+        # bubble should sit close above the mock-up (Lucy, 02/12/2026: the
+        # old "whichever is smaller" logic anchored near the top of the
+        # frame instead once box_h was correctly a bit smaller, leaving a
+        # large gap above the mock-up).
+        box_y = max(20, PHONE_MOCKUP_TOP - 20 - box_h)
 
     _, text_positions = _organic_bubble(draw, lines, font, line_h, REEL_W / 2, box_y, PALE_LILAC + (235,))
     for (x, y), line in zip(text_positions, lines):
@@ -422,14 +441,13 @@ def _render_photo_caption_frame(text: str, photo_path, out_path: Path):
     draw = ImageDraw.Draw(img)
 
     max_w = REEL_W - 240
-    pad_y = 50
     font_size = 56
     max_bubble_h = REEL_H * 0.4
     while True:
         font = _font(font_size, 600)
         lines = _wrap_text(draw, text, font, max_w)
         line_h = font.size + 18
-        bubble_h = line_h * len(lines) + pad_y * 2
+        bubble_h = _bubble_height(line_h, len(lines))
         if bubble_h <= max_bubble_h or font_size <= 36:
             break
         font_size -= 4
