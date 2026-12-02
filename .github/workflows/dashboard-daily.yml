@@ -1,15 +1,15 @@
 name: Daily dashboard
 
-# GitHub Actions cron is always UTC, with no timezone option, so this
-# triggers twice (around 05:00 and 06:00 UTC) to cover both BST and GMT,
-# and the "Check it is 06:00 in London" step below skips the wrong one of
-# the two on any given day - the actual 06:00 Europe/London run always
-# proceeds, the other is a cheap no-op.
-#
-# Deliberately NOT exactly on the hour: GitHub's own docs flag the top of
-# the hour as the highest-load, most delay-prone time for scheduled runs
-# to fire - see https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#schedule.
-# (The gate step only checks the hour, not the minute, so this is safe.)
+# This used to gate on "is it 06:00 in London right now" to pick the right
+# one of two BST/GMT-safe cron slots. Dropped on 2026-12-02: GitHub's own
+# scheduler for this repo turned out to fire hours late and drifting later
+# every day (confirmed via run history - actual fire times ranged from
+# 14:00 to past midnight UTC over one week), so the hour-match gate was
+# silently skipping almost every real run. Two cron entries are kept for
+# redundancy (more chances per day that one fires promptly), and the job
+# now always runs on any schedule trigger, whenever it actually fires -
+# run_job.py's own idempotency (has_successful_snapshot / already_posted)
+# makes a same-day repeat harmless rather than a duplicate Slack post.
 on:
   schedule:
     - cron: "7 5 * * *"
@@ -44,20 +44,10 @@ jobs:
     permissions:
       contents: write
     steps:
-      - name: Check it is 06:00 in London (scheduled runs only)
+      - name: Always proceed (idempotency in run_job.py handles repeats)
         id: gate
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            echo "run=true" >> "$GITHUB_OUTPUT"
-          else
-            HOUR=$(TZ="Europe/London" date +%H)
-            echo "London hour is $HOUR"
-            if [ "$HOUR" = "06" ]; then
-              echo "run=true" >> "$GITHUB_OUTPUT"
-            else
-              echo "run=false" >> "$GITHUB_OUTPUT"
-            fi
-          fi
+          echo "run=true" >> "$GITHUB_OUTPUT"
 
       - name: Checkout code
         if: steps.gate.outputs.run == 'true'
