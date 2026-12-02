@@ -274,10 +274,25 @@ older `OSO_Content_Plan_Prioritised.xlsx` is no longer the source for posts.
   specifically — later beats, once a phone mock-up is on screen, follow the
   caption-placement rule below instead.
 - **Captions.** On-screen captions sit above the phone mock-up and never
-  overlap it. The standard caption style is an organic speech bubble: a
-  soft, slightly irregular rounded shape (not a plain rectangle), pale
+  overlap it. The standard caption style is an organic speech bubble: pale
   lilac fill, navy text, in OSO's own font and brand colours. This replaces
   the old rectangular navy box with white text.
+  **The bubble must stay smooth and hug the actual text (confirmed by
+  Lucy 02/12/2026)** - one rounded pill per line, each sized to that
+  line's own width (so a short line reads narrower than a long one, not
+  padded out to match it), with consecutive lines overlapping just enough
+  to read as one continuous shape. No scalloped, bumpy or stamp-like edge
+  - that was tried once and explicitly rejected the same day. Built as
+  `_organic_bubble()` in `automation/visual_step.py` (and its own copy in
+  `automation/build_question_compare_template.py`, which has no shared
+  import with that module) - reuse that function rather than drawing a
+  bubble by hand.
+- **Founder-photo Reels (one photo, changing wording per beat - 01/12,
+  06/12, 04/01) put the caption above the photo, not below it** (swapped
+  02/12/2026 after the first cut had it the other way round) - wording up,
+  photo down, same as every other Reel's caption-above-content rule. Built
+  as `build_founder_reel()` / `_render_photo_caption_frame()` in
+  `automation/visual_step.py`.
 - **Text and images never overlap.** Leave clear space between on-screen
   text and any picture, phone mock-up or illustration — if the layout would
   need the caption to sit on top of one, shrink or reposition the image
