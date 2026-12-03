@@ -1,7 +1,7 @@
 window.DASHBOARD_DATA = {
   "meta": {
-    "todayLabel": "Wednesday 02/12/2026",
-    "yesterdayLabel": "Tuesday 01/12/2026",
+    "todayLabel": "Thursday 03/12/2026",
+    "yesterdayLabel": "Wednesday 02/12/2026",
     "runUsage": {
       "claudeCalls": 0
     }
@@ -10,26 +10,26 @@ window.DASHBOARD_DATA = {
     "today": {
       "newTrial": {
         "v": 0,
-        "d1": null,
+        "d1": 0,
         "d7": 0
       },
       "newPaid": {
         "v": 0,
-        "d1": null,
+        "d1": 0,
         "d7": 0
       },
       "revenue": {
         "v": 0.0,
-        "d1": null,
+        "d1": 0.0,
         "d7": 0.0
       },
       "failedPayments": {
         "v": 0,
-        "d1": null,
+        "d1": 0,
         "d7": 0
       },
       "followersGained": {
-        "v": null,
+        "v": 0,
         "d1": null,
         "d7": null
       }
@@ -87,9 +87,11 @@ window.DASHBOARD_DATA = {
           "25",
           "26",
           "29",
-          "01"
+          "01",
+          "02"
         ],
         "values": [
+          0,
           0,
           0,
           0,
@@ -146,7 +148,7 @@ window.DASHBOARD_DATA = {
           "total": 29,
           "week": {
             "cur": 29,
-            "prev": 24
+            "prev": 25
           },
           "month": {
             "cur": 29,
@@ -165,17 +167,17 @@ window.DASHBOARD_DATA = {
   "social": {
     "today": {
       "igFollowersGained": {
-        "v": null,
+        "v": 0,
         "d1": null,
         "d7": null
       },
       "igEngagementRate": {
-        "v": 13.793103448275861,
+        "v": null,
         "d1": null,
         "d7": null
       },
       "pageFollowersGained": {
-        "v": null,
+        "v": 0,
         "d1": null,
         "d7": null
       }
@@ -306,7 +308,7 @@ window.DASHBOARD_DATA = {
       "followers": {
         "now": 15,
         "vsYesterday": {
-          "from": null,
+          "from": 15,
           "to": 15
         },
         "vsLastWeek": {
@@ -318,53 +320,48 @@ window.DASHBOARD_DATA = {
       "engagementRate": null
     },
     "instagram": {
-      "status": "on",
-      "reason": "Instagram reach is not available with the current Meta permissions.",
+      "status": "watch",
+      "reason": "No Instagram post yesterday.",
       "followers": {
         "now": 29,
         "vsYesterday": {
-          "from": null,
+          "from": 29,
           "to": 29
         },
         "vsLastWeek": {
-          "from": 24,
+          "from": 25,
           "to": 29
         }
       },
-      "bestPost": {
-        "comments": 0,
-        "image_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/941048791_1829182634959217_1372191185461638715_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Bdyt8iEf5GoQ7kNvwGQDHfP&_nc_oc=AdrXs1xw71HAukUlLMWotXgXB5K2v8-9nVrB8zRdhgd3n_03g4ynyRMCyTaB1cI-69Q&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=WO442agRraQojm8MWbidGQ&_nc_tpa=Q5bMBQKmyP53DW9yJlN95bu1bFaVAZ9wb_kYy45dTMNagCegG6QFB6HXH77nBzRd2gwm4Umt65jw5Sr05w&_nc_ct=RQosPBUKFQoAAAA&oh=00_AQX6sTf63ToM1yd7jM0vFnTQW6XqBejOwMxRgwv7LxNuCg&oe=6B15C786",
-        "likes": 4,
-        "permalink": "https://www.instagram.com/reel/Dga6cWTg1J5/"
-      },
-      "engagementRate": 0.13793103448275862
+      "bestPost": null,
+      "engagementRate": null
     }
   },
   "beta": {
     "today": {
       "activeUsers": {
         "v": 0,
-        "d1": null,
+        "d1": 0,
         "d7": 0
       },
       "tasksTickedDone": {
         "v": 0,
-        "d1": null,
+        "d1": 0,
         "d7": 0
       },
       "paidTicks": {
         "v": 0,
-        "d1": null,
+        "d1": 0,
         "d7": 0
       },
       "clientsAdded": {
         "v": 0,
-        "d1": null,
+        "d1": 0,
         "d7": 0
       },
       "linaRemindersSent": {
         "v": 0,
-        "d1": null,
+        "d1": 0,
         "d7": 0
       }
     },
