@@ -3,7 +3,7 @@
   "date": "2026-12-03",
   "dry_run": false,
   "force": false,
-  "slack_posted": true,
+  "slack_posted": false,
   "source_statuses": {
     "meta": "ok",
     "posthog": "ok",
