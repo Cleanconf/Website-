@@ -154,13 +154,24 @@ def check_instagram_publishing_limit():
 def _git_authed(args: list[str], cwd: Path):
     token = ENV["GITHUB_TOKEN"]
     header = f"AUTHORIZATION: basic {base64.b64encode(f'x-access-token:{token}'.encode()).decode()}"
-    subprocess.run(
+    result = subprocess.run(
         # http.postBuffer raised from git's small default - a binary file
         # (a Reel) push failed against the default with "RPC failed; HTTP
         # 400 ... unexpected disconnect" the first time this ran for real.
         ["git", "-c", f"http.extraheader={header}", "-c", "http.postBuffer=157286400", *args],
-        check=True, cwd=cwd,
+        cwd=cwd, capture_output=True, text=True,
     )
+    if result.returncode != 0:
+        # Never let subprocess.CalledProcessError's default str() reach a
+        # log line or a .status file - it includes the full argv, and that
+        # argv contains the auth header with the live token in it (found
+        # 04/12/2026: a failed push wrote the token in cleartext into both
+        # the day's log and story.status). Raise with only the plain git
+        # args and git's own stderr - which also means the real failure
+        # reason is visible for the first time, instead of being silently
+        # inherited straight to the console and lost.
+        stderr = result.stderr.strip()
+        raise RuntimeError(f"git {' '.join(args)} failed: {stderr or f'exit status {result.returncode}'}")
 
 
 def _ensure_main_worktree():
