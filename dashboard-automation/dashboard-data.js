@@ -1,7 +1,7 @@
 window.DASHBOARD_DATA = {
   "meta": {
-    "todayLabel": "Saturday 05/12/2026",
-    "yesterdayLabel": "Friday 04/12/2026",
+    "todayLabel": "Sunday 06/12/2026",
+    "yesterdayLabel": "Saturday 05/12/2026",
     "runUsage": {
       "claudeCalls": 0
     }
@@ -29,7 +29,7 @@ window.DASHBOARD_DATA = {
         "d7": null
       },
       "followersGained": {
-        "v": 1,
+        "v": 0,
         "d1": null,
         "d7": null
       }
@@ -90,9 +90,11 @@ window.DASHBOARD_DATA = {
           "01",
           "02",
           "03",
-          "04"
+          "04",
+          "05"
         ],
         "values": [
+          0,
           0,
           0,
           0,
@@ -171,12 +173,12 @@ window.DASHBOARD_DATA = {
   "social": {
     "today": {
       "igFollowersGained": {
-        "v": 1,
+        "v": 0,
         "d1": null,
         "d7": null
       },
       "igEngagementRate": {
-        "v": 0.0,
+        "v": null,
         "d1": null,
         "d7": null
       },
@@ -324,12 +326,12 @@ window.DASHBOARD_DATA = {
       "engagementRate": null
     },
     "instagram": {
-      "status": "on",
-      "reason": "Instagram reach is not available with the current Meta permissions.",
+      "status": "watch",
+      "reason": "No Instagram post yesterday.",
       "followers": {
         "now": 30,
         "vsYesterday": {
-          "from": 29,
+          "from": 30,
           "to": 30
         },
         "vsLastWeek": {
@@ -337,13 +339,8 @@ window.DASHBOARD_DATA = {
           "to": 30
         }
       },
-      "bestPost": {
-        "comments": 0,
-        "image_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/941060963_1204488548577953_7639007725109520296_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=QfkYwsVmcFQQ7kNvwHLtS3l&_nc_oc=Adpm1ZrrMR0dnIv1j_pVd7exnD4Ps4NClWwkwVNk2ltSdZKUGdHGIXnVE5xA1ddtECY&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=9Tpz7YVAStFyLN1J61EDzg&_nc_tpa=Q5bMBQIhnJ62uyqzx8At13_68nE6VIbJxVfyyCAwNSJU4kzM1jS4ddg282TQkGE3pBgkbBtaI2UAAEffpw&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQXEQqpmvtalyvoJFVVwuydIm2pcdhRi1Vgc61Lb2zBtNg&oe=6B19DD10",
-        "likes": 0,
-        "permalink": "https://www.instagram.com/reel/DgiOHHWK7HL/"
-      },
-      "engagementRate": 0.0
+      "bestPost": null,
+      "engagementRate": null
     }
   },
   "beta": {
