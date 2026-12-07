@@ -1,7 +1,7 @@
 window.DASHBOARD_DATA = {
   "meta": {
-    "todayLabel": "Sunday 06/12/2026",
-    "yesterdayLabel": "Saturday 05/12/2026",
+    "todayLabel": "Monday 07/12/2026",
+    "yesterdayLabel": "Sunday 06/12/2026",
     "runUsage": {
       "claudeCalls": 0
     }
@@ -11,22 +11,22 @@ window.DASHBOARD_DATA = {
       "newTrial": {
         "v": 0,
         "d1": 0,
-        "d7": null
+        "d7": 0
       },
       "newPaid": {
         "v": 0,
         "d1": 0,
-        "d7": null
+        "d7": 0
       },
       "revenue": {
         "v": 0.0,
         "d1": 0.0,
-        "d7": null
+        "d7": 0.0
       },
       "failedPayments": {
         "v": 0,
         "d1": 0,
-        "d7": null
+        "d7": 0
       },
       "followersGained": {
         "v": 0,
@@ -73,7 +73,7 @@ window.DASHBOARD_DATA = {
       "status": "watch",
       "now": 0,
       "vsLW": {
-        "from": null,
+        "from": 0,
         "to": 0
       },
       "vsLM": {
@@ -91,9 +91,11 @@ window.DASHBOARD_DATA = {
           "02",
           "03",
           "04",
-          "05"
+          "05",
+          "06"
         ],
         "values": [
+          0,
           0,
           0,
           0,
@@ -142,7 +144,7 @@ window.DASHBOARD_DATA = {
           "total": 15,
           "week": {
             "cur": 15,
-            "prev": null
+            "prev": 15
           },
           "month": {
             "cur": 15,
@@ -154,7 +156,7 @@ window.DASHBOARD_DATA = {
           "total": 30,
           "week": {
             "cur": 30,
-            "prev": null
+            "prev": 29
           },
           "month": {
             "cur": 30,
@@ -178,7 +180,7 @@ window.DASHBOARD_DATA = {
         "d7": null
       },
       "igEngagementRate": {
-        "v": null,
+        "v": 3.3333333333333335,
         "d1": null,
         "d7": null
       },
@@ -318,7 +320,7 @@ window.DASHBOARD_DATA = {
           "to": 15
         },
         "vsLastWeek": {
-          "from": null,
+          "from": 15,
           "to": 15
         }
       },
@@ -326,8 +328,8 @@ window.DASHBOARD_DATA = {
       "engagementRate": null
     },
     "instagram": {
-      "status": "watch",
-      "reason": "No Instagram post yesterday.",
+      "status": "on",
+      "reason": "Instagram reach is not available with the current Meta permissions.",
       "followers": {
         "now": 30,
         "vsYesterday": {
@@ -335,12 +337,17 @@ window.DASHBOARD_DATA = {
           "to": 30
         },
         "vsLastWeek": {
-          "from": null,
+          "from": 29,
           "to": 30
         }
       },
-      "bestPost": null,
-      "engagementRate": null
+      "bestPost": {
+        "comments": 0,
+        "image_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/945581638_17918789046493492_416281765704456361_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=8qaRHjJqfy8Q7kNvwHTtEcr&_nc_oc=Adry2N7-uAFMKP4tWnYBuLN4f246F4G4u2_thHbEmKTIpZRakgZPwSuWqEI0vhtFcn8&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JtwvUTc98OeypgbGbhzU5A&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVWNs2CoZjdLLyPK_TSXZBewa74f9oalmifmgFuMQyXWQ&oe=6B1CAB87",
+        "likes": 1,
+        "permalink": "https://www.instagram.com/p/DgnxCL1kekz/"
+      },
+      "engagementRate": 0.03333333333333333
     }
   },
   "beta": {
@@ -348,27 +355,27 @@ window.DASHBOARD_DATA = {
       "activeUsers": {
         "v": 0,
         "d1": 0,
-        "d7": null
+        "d7": 0
       },
       "tasksTickedDone": {
         "v": 0,
         "d1": 0,
-        "d7": null
+        "d7": 0
       },
       "paidTicks": {
         "v": 0,
         "d1": 0,
-        "d7": null
+        "d7": 0
       },
       "clientsAdded": {
         "v": 0,
         "d1": 0,
-        "d7": null
+        "d7": 0
       },
       "linaRemindersSent": {
         "v": 0,
         "d1": 0,
-        "d7": null
+        "d7": 0
       }
     },
     "insights": [],
