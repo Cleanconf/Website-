@@ -1,7 +1,7 @@
 window.DASHBOARD_DATA = {
   "meta": {
-    "todayLabel": "Tuesday 08/12/2026",
-    "yesterdayLabel": "Monday 07/12/2026",
+    "todayLabel": "Wednesday 09/12/2026",
+    "yesterdayLabel": "Tuesday 08/12/2026",
     "runUsage": {
       "claudeCalls": 0
     }
@@ -11,25 +11,25 @@ window.DASHBOARD_DATA = {
       "newTrial": {
         "v": 0,
         "d1": 0,
-        "d7": null
+        "d7": 0
       },
       "newPaid": {
         "v": 0,
         "d1": 0,
-        "d7": null
+        "d7": 0
       },
       "revenue": {
         "v": 0.0,
         "d1": 0.0,
-        "d7": null
+        "d7": 0.0
       },
       "failedPayments": {
         "v": 0,
         "d1": 0,
-        "d7": null
+        "d7": 0
       },
       "followersGained": {
-        "v": 3,
+        "v": 1,
         "d1": null,
         "d7": null
       }
@@ -73,7 +73,7 @@ window.DASHBOARD_DATA = {
       "status": "watch",
       "now": 0,
       "vsLW": {
-        "from": null,
+        "from": 0,
         "to": 0
       },
       "vsLM": {
@@ -93,9 +93,11 @@ window.DASHBOARD_DATA = {
           "04",
           "05",
           "06",
-          "07"
+          "07",
+          "08"
         ],
         "values": [
+          0,
           0,
           0,
           0,
@@ -146,7 +148,7 @@ window.DASHBOARD_DATA = {
           "total": 15,
           "week": {
             "cur": 15,
-            "prev": null
+            "prev": 15
           },
           "month": {
             "cur": 15,
@@ -155,13 +157,13 @@ window.DASHBOARD_DATA = {
         },
         {
           "channel": "Instagram",
-          "total": 33,
+          "total": 34,
           "week": {
-            "cur": 33,
-            "prev": null
+            "cur": 34,
+            "prev": 29
           },
           "month": {
-            "cur": 33,
+            "cur": 34,
             "prev": null
           }
         }
@@ -177,12 +179,12 @@ window.DASHBOARD_DATA = {
   "social": {
     "today": {
       "igFollowersGained": {
-        "v": 3,
+        "v": 1,
         "d1": null,
         "d7": null
       },
       "igEngagementRate": {
-        "v": 0.0,
+        "v": 8.823529411764707,
         "d1": null,
         "d7": null
       },
@@ -322,7 +324,7 @@ window.DASHBOARD_DATA = {
           "to": 15
         },
         "vsLastWeek": {
-          "from": null,
+          "from": 15,
           "to": 15
         }
       },
@@ -333,23 +335,23 @@ window.DASHBOARD_DATA = {
       "status": "on",
       "reason": "Instagram reach is not available with the current Meta permissions.",
       "followers": {
-        "now": 33,
+        "now": 34,
         "vsYesterday": {
-          "from": 30,
-          "to": 33
+          "from": 33,
+          "to": 34
         },
         "vsLastWeek": {
-          "from": null,
-          "to": 33
+          "from": 29,
+          "to": 34
         }
       },
       "bestPost": {
         "comments": 0,
-        "image_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/950701873_17918892849493492_6648401050802700245_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMiJ9&_nc_ohc=6Wnny7e_noIQ7kNvwFpD9Xx&_nc_oc=Adqjtu9qGceizhqWyk5JQ7nUq3h0vJf_sAvXe8youfL50z89CwU3hI6aZSHtH7DtYlo&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=VfndCQxpEYo1ssGrtfuVkA&_nc_ct=FQQ1CCw8FQoVAgAAAA&oh=00_AQWYf5JgmwgQCFrRAnc1AY2WIvna5kAiGKqrGK1PzWPkTA&oe=6B1DFC59",
-        "likes": 0,
-        "permalink": "https://www.instagram.com/p/DgqSPX3D8Vr/"
+        "image_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/948605389_17918947890493492_8238665609567249376_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=EDXP1_B5ZJcQ7kNvwFWvn-L&_nc_oc=Adr1jPTToutSvmucJUa0p3qFUfilBjp3Jx0MSRAs70qG8qty5oR99_AL3FTmrPdtyfM&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=xFSYECe-DG-RZ1ZqhIqIiQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXU773xWU03BqaMbAfvpDs065d1QcQpcG7xLHD47en_gw&oe=6B1F74EB",
+        "likes": 3,
+        "permalink": "https://www.instagram.com/p/DgrvMtUm1tV/"
       },
-      "engagementRate": 0.0
+      "engagementRate": 0.08823529411764706
     }
   },
   "beta": {
@@ -357,27 +359,27 @@ window.DASHBOARD_DATA = {
       "activeUsers": {
         "v": 0,
         "d1": 0,
-        "d7": null
+        "d7": 0
       },
       "tasksTickedDone": {
         "v": 0,
         "d1": 0,
-        "d7": null
+        "d7": 0
       },
       "paidTicks": {
         "v": 0,
         "d1": 0,
-        "d7": null
+        "d7": 0
       },
       "clientsAdded": {
         "v": 0,
         "d1": 0,
-        "d7": null
+        "d7": 0
       },
       "linaRemindersSent": {
         "v": 0,
         "d1": 0,
-        "d7": null
+        "d7": 0
       }
     },
     "insights": [],
