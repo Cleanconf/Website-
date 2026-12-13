@@ -1,7 +1,7 @@
 window.DASHBOARD_DATA = {
   "meta": {
-    "todayLabel": "Saturday 12/12/2026",
-    "yesterdayLabel": "Friday 11/12/2026",
+    "todayLabel": "Sunday 13/12/2026",
+    "yesterdayLabel": "Saturday 12/12/2026",
     "runUsage": {
       "claudeCalls": 0
     }
@@ -97,9 +97,11 @@ window.DASHBOARD_DATA = {
           "08",
           "09",
           "10",
-          "11"
+          "11",
+          "12"
         ],
         "values": [
+          0,
           0,
           0,
           0,
