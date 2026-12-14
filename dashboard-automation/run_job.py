@@ -21,7 +21,7 @@ import sys
 import time
 import traceback
 
-from date_utils import dates_between_inclusive, yesterday_london
+from date_utils import add_london_calendar_days, dates_between_inclusive, yesterday_london
 from formatting import format_count, format_pence
 from insights import generate_insight
 from render_dashboard import write_dashboard_data
@@ -48,6 +48,17 @@ from storage import (
 FETCHERS = {"stripe": fetch_stripe_daily_raw, "posthog": fetch_posthog_daily_raw, "meta": fetch_meta_daily_raw}
 SOURCE_RETRIES = 2  # up to 2 retries (3 attempts total) with backoff.
 SOURCE_TIMEOUT_SECONDS = 30
+
+# Holiday pause, agreed 2026-12-09: skip the Slack post, but keep fetching
+# data and publishing the dashboard page as normal - the page stays current
+# for anyone who checks it, there's just no daily nudge in the channel.
+# Resumes on this date (inclusive). Safe to delete this whole block once
+# past it.
+SLACK_PAUSED_UNTIL_LONDON_DATE = "2027-01-04"
+
+
+def _slack_paused(today_london_date: str) -> bool:
+    return today_london_date < SLACK_PAUSED_UNTIL_LONDON_DATE
 
 # A reasonable first cut at Business overview's headline numbers, spanning
 # both sources. Will likely change once the full dashboard design (not just
@@ -211,9 +222,17 @@ def run_dashboard_job(date_str: str | None = None, force: bool = False, dry_run:
         dashboard_url="https://osoorganised.co.uk/internal-dashboard/",
     )
 
+    # Gated on the real current date, not date_str - a backfill run during the
+    # pause should still stay quiet, and one run after it ends should post
+    # normally even for an earlier date_str.
+    today_london = add_london_calendar_days(yesterday_london(), 1)
+    slack_paused = _slack_paused(today_london)
+
     posted = False
     if dry_run:
         print(f"[dashboard] Dry run — Slack message not sent:\n{message['text']}")
+    elif slack_paused:
+        print(f"[dashboard] Slack paused until {SLACK_PAUSED_UNTIL_LONDON_DATE} - not posting (data and page still updated as normal).")
     else:
         existing_run = get_run(date_str)
         already_posted = bool(existing_run and existing_run.get("slack_posted"))
