@@ -10,10 +10,17 @@ name: Daily dashboard
 # now always runs on any schedule trigger, whenever it actually fires -
 # run_job.py's own idempotency (has_successful_snapshot / already_posted)
 # makes a same-day repeat harmless rather than a duplicate Slack post.
+#
+# Moved earlier again on 2026-12-09 (was 05:07/06:07 UTC): the drift kept
+# compounding daily even after the gate was dropped - 14:00 on the 5th,
+# 16:48 on the 7th, 18:46 on the 9th - so the nominal time was pushed back
+# to buy more room before the "before 9am" requirement. This is a buffer,
+# not a guarantee: if the same drift pattern resumes from this new
+# baseline, it could still slip past 9am again within a week or two.
 on:
   schedule:
-    - cron: "7 5 * * *"
-    - cron: "7 6 * * *"
+    - cron: "17 2 * * *"
+    - cron: "47 2 * * *"
   workflow_dispatch:
     inputs:
       date:
