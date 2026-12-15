@@ -1,7 +1,7 @@
 window.DASHBOARD_DATA = {
   "meta": {
-    "todayLabel": "Sunday 13/12/2026",
-    "yesterdayLabel": "Saturday 12/12/2026",
+    "todayLabel": "Tuesday 15/12/2026",
+    "yesterdayLabel": "Monday 14/12/2026",
     "runUsage": {
       "claudeCalls": 0
     }
@@ -10,26 +10,26 @@ window.DASHBOARD_DATA = {
     "today": {
       "newTrial": {
         "v": 0,
-        "d1": 0,
+        "d1": null,
         "d7": 0
       },
       "newPaid": {
-        "v": 0,
-        "d1": 0,
+        "v": 1,
+        "d1": null,
         "d7": 0
       },
       "revenue": {
         "v": 0.0,
-        "d1": 0.0,
+        "d1": null,
         "d7": 0.0
       },
       "failedPayments": {
         "v": 0,
-        "d1": 0,
+        "d1": null,
         "d7": 0
       },
       "followersGained": {
-        "v": 0,
+        "v": null,
         "d1": null,
         "d7": null
       }
@@ -40,30 +40,30 @@ window.DASHBOARD_DATA = {
       "revenue": {
         "week": {
           "cur": 0.0,
-          "prev": null
+          "prev": 0.0
         },
         "month": {
-          "cur": 0.0,
+          "cur": null,
           "prev": null
         }
       },
       "newTrial": {
         "week": {
           "cur": 0,
-          "prev": null
+          "prev": 0
         },
         "month": {
-          "cur": 0,
+          "cur": null,
           "prev": null
         }
       },
       "newPaid": {
         "week": {
-          "cur": 0,
-          "prev": null
+          "cur": 1,
+          "prev": 0
         },
         "month": {
-          "cur": 0,
+          "cur": null,
           "prev": null
         }
       },
@@ -98,9 +98,11 @@ window.DASHBOARD_DATA = {
           "09",
           "10",
           "11",
-          "12"
+          "12",
+          "14"
         ],
         "values": [
+          0,
           0,
           0,
           0,
@@ -127,20 +129,20 @@ window.DASHBOARD_DATA = {
       "churn": {
         "week": {
           "cur": 0,
-          "prev": null
+          "prev": 0
         },
         "month": {
-          "cur": 0,
+          "cur": null,
           "prev": null
         }
       },
       "failedPayments": {
         "week": {
           "cur": 0,
-          "prev": null
+          "prev": 0
         },
         "month": {
-          "cur": 0,
+          "cur": null,
           "prev": null
         }
       },
@@ -153,13 +155,13 @@ window.DASHBOARD_DATA = {
       "followers": [
         {
           "channel": "Facebook",
-          "total": 15,
+          "total": 16,
           "week": {
-            "cur": 15,
+            "cur": 16,
             "prev": 15
           },
           "month": {
-            "cur": 15,
+            "cur": 16,
             "prev": null
           }
         },
@@ -168,7 +170,7 @@ window.DASHBOARD_DATA = {
           "total": 35,
           "week": {
             "cur": 35,
-            "prev": 30
+            "prev": 33
           },
           "month": {
             "cur": 35,
@@ -187,7 +189,7 @@ window.DASHBOARD_DATA = {
   "social": {
     "today": {
       "igFollowersGained": {
-        "v": 0,
+        "v": null,
         "d1": null,
         "d7": null
       },
@@ -197,7 +199,7 @@ window.DASHBOARD_DATA = {
         "d7": null
       },
       "pageFollowersGained": {
-        "v": 0,
+        "v": null,
         "d1": null,
         "d7": null
       }
@@ -326,14 +328,14 @@ window.DASHBOARD_DATA = {
       "status": "watch",
       "reason": "Facebook best post, engagement rate and reach are not available with the current Meta permissions.",
       "followers": {
-        "now": 15,
+        "now": 16,
         "vsYesterday": {
-          "from": 15,
-          "to": 15
+          "from": null,
+          "to": 16
         },
         "vsLastWeek": {
           "from": 15,
-          "to": 15
+          "to": 16
         }
       },
       "bestPost": null,
@@ -345,11 +347,11 @@ window.DASHBOARD_DATA = {
       "followers": {
         "now": 35,
         "vsYesterday": {
-          "from": 35,
+          "from": null,
           "to": 35
         },
         "vsLastWeek": {
-          "from": 30,
+          "from": 33,
           "to": 35
         }
       },
@@ -361,27 +363,27 @@ window.DASHBOARD_DATA = {
     "today": {
       "activeUsers": {
         "v": 0,
-        "d1": 0,
+        "d1": null,
         "d7": 0
       },
       "tasksTickedDone": {
         "v": 0,
-        "d1": 0,
+        "d1": null,
         "d7": 0
       },
       "paidTicks": {
         "v": 0,
-        "d1": 0,
+        "d1": null,
         "d7": 0
       },
       "clientsAdded": {
         "v": 0,
-        "d1": 0,
+        "d1": null,
         "d7": 0
       },
       "linaRemindersSent": {
         "v": 0,
-        "d1": 0,
+        "d1": null,
         "d7": 0
       }
     },
@@ -397,7 +399,7 @@ window.DASHBOARD_DATA = {
     "sessionsPerUserWeekToDate": null,
     "technical": {
       "acceptanceRate": null,
-      "straightThroughRate": null
+      "straightThroughRate": 100.0
     }
   }
 };
