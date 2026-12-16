@@ -2,11 +2,13 @@
   "date": "2026-12-15",
   "error": null,
   "raw": {
-    "active_users": 0,
-    "avg_session_seconds": null,
+    "active_users": 1,
+    "avg_session_seconds": 0.0,
     "clients_added": 0,
     "cta_clicks": 0,
-    "device_type_counts": {},
+    "device_type_counts": {
+      "Desktop": 1
+    },
     "feature_coverage_users": {
       "Calendar": 0,
       "Contacts": 0,
@@ -14,12 +16,16 @@
       "Payments": 0,
       "Services": 0
     },
-    "hour_of_day_counts": {},
+    "hour_of_day_counts": {
+      "17": 1
+    },
     "lina_reminders_sent": 0,
     "new_trial_sign_ups": 0,
-    "os_counts": {},
+    "os_counts": {
+      "Mac OS X": 1
+    },
     "paid_ticks": 0,
-    "sessions_per_active_user_week_to_date": null,
+    "sessions_per_active_user_week_to_date": 3.0,
     "sign_ups_by_channel": {},
     "tasks_created": 0,
     "tasks_ticked_done": 0

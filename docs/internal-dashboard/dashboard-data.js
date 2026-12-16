@@ -181,9 +181,24 @@ window.DASHBOARD_DATA = {
         }
       ],
       "usage": {
-        "hourOfDay": null,
-        "device": null,
-        "platform": null
+        "hourOfDay": [
+          {
+            "label": "17:00",
+            "value": 100.0
+          }
+        ],
+        "device": [
+          {
+            "label": "Desktop",
+            "value": 100.0
+          }
+        ],
+        "platform": [
+          {
+            "label": "Mac OS X",
+            "value": 100.0
+          }
+        ]
       },
       "reason": "On target - nothing needs attention here right now."
     }
@@ -359,7 +374,7 @@ window.DASHBOARD_DATA = {
       },
       "bestPost": {
         "comments": 0,
-        "image_url": "https://scontent-sea5-2.cdninstagram.com/v/t51.71878-15/958151861_1180126374561212_3120105373631969252_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=ztdLlczaBSsQ7kNvwF7rFAE&_nc_oc=Ado2Xtq4bwFHBraXDDWoy__WWJLgO3WzYmciHZMjg_7dt_TERhRDyv89DEGfBVbPOC8&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=iZHdguIl4UvPorP24gLh6Q&_nc_tpa=Q5bMBQKcZ6v-3HMAH9qC_6msA_uv5DjGg3qiuxEF0SnYG86lTY_kfpo814Dd5migBAroGZ_YQOEsZDfmHw&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQVkEYF1eHhzn36kgksNJ9mlGOfCezYHTjzlL_-_jzL_tg&oe=6B286F63",
+        "image_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.71878-15/958151861_1180126374561212_3120105373631969252_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=ztdLlczaBSsQ7kNvwFCUthd&_nc_oc=AdoDBIK3RHFMneNrlplxsLPgeWOYhsMIKTBbsqJ91CkQ1ykWOhDsXgcLtiL0tad5vns&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=MIH4O8fWucCcGbcYr6pc9A&_nc_tpa=Q5bMBQIlaqxkO7SBLLuR3BGJhChwrW2QtXUTmQjfbwDU2ksj371nxu4MKwqDKAAVhF1gACFPdhBmSA3aoA&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQUQIyIj0970foAw_v_wVWfKMaN5_WedCEfnXxm9xCp5eQ&oe=6B28A7A3",
         "likes": 1,
         "permalink": "https://www.instagram.com/reel/Dg-wZpwo_nw/"
       },
@@ -369,7 +384,7 @@ window.DASHBOARD_DATA = {
   "beta": {
     "today": {
       "activeUsers": {
-        "v": 0,
+        "v": 1,
         "d1": 0,
         "d7": 0
       },
@@ -395,15 +410,36 @@ window.DASHBOARD_DATA = {
       }
     },
     "insights": [],
-    "featureCoverage": null,
-    "avgSessionSeconds": null,
+    "featureCoverage": [
+      {
+        "label": "Calendar",
+        "value": 0.0
+      },
+      {
+        "label": "Contacts",
+        "value": 0.0
+      },
+      {
+        "label": "Dashboard",
+        "value": 0.0
+      },
+      {
+        "label": "Payments",
+        "value": 0.0
+      },
+      {
+        "label": "Services",
+        "value": 0.0
+      }
+    ],
+    "avgSessionSeconds": 0.0,
     "paymentRecordingRate": null,
     "paymentRecordingCounts": {
       "paidTicks": 0,
       "tasksCreated": 0
     },
     "linaRemindersSentYesterday": 0,
-    "sessionsPerUserWeekToDate": null,
+    "sessionsPerUserWeekToDate": 3.0,
     "technical": {
       "acceptanceRate": null,
       "straightThroughRate": null
