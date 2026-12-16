@@ -62,6 +62,8 @@ META_METRIC_KINDS = {
 # directly from the raw snapshot rather than rolled up.
 WEBSITE_METRIC_KINDS = {
     "new_visitors": "sum",
+    "signup_button_clicks": "sum",
+    "signup_button_clickers": "sum",
 }
 
 METRIC_KINDS_BY_SOURCE = {

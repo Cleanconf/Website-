@@ -61,6 +61,21 @@ def _total_dwell_seconds(in_window: str) -> float | None:
     return rows[0][0] if rows and rows[0][0] is not None else None
 
 
+def _signup_click_filter() -> str:
+    """There's no dedicated sign-up page - sign-up happens through 'Join the Beta' / 'Sign up for the free beta' style buttons that link straight to the app. beta_cta_clicked is the real event already firing for these (confirmed live, with link_url, button_text and button_position properties) - scoped here to clicks that actually point at the app, not any other use the same event name might pick up later."""
+    return f"event = 'beta_cta_clicked' and {_host_filter()} and properties.link_url like '%app.osoorganised.co.uk%'"
+
+
+def _signup_button_clicks(in_window: str) -> int:
+    rows = _run(f"select count() from events where {_signup_click_filter()} and {in_window}")
+    return rows[0][0] if rows else 0
+
+
+def _signup_button_clickers(in_window: str) -> int:
+    rows = _run(f"select count(distinct person_id) from events where {_signup_click_filter()} and {in_window}")
+    return rows[0][0] if rows else 0
+
+
 def _pageview_counts_by_path() -> dict:
     """All-time (since launch) pageview counts per path - for most/least visited pages. Low traffic so far means this can read thin; that's real, not a bug."""
     rows = _run(f"select properties.$pathname, count() from events where event = '$pageview' and {_host_filter()} group by properties.$pathname")
@@ -78,4 +93,6 @@ def fetch_website_daily_raw(date_str: str) -> dict:
         "new_visitors": _new_visitors(start, end),
         "total_dwell_seconds": _total_dwell_seconds(in_window),
         "pageview_counts_by_path": _pageview_counts_by_path(),
+        "signup_button_clicks": _signup_button_clicks(in_window),
+        "signup_button_clickers": _signup_button_clickers(in_window),
     }

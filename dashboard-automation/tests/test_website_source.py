@@ -4,6 +4,10 @@ from sources.website_source import fetch_website_daily_raw
 
 
 def _fake_query(query: str) -> list[list]:
+    if "beta_cta_clicked" in query and "distinct person_id" in query:
+        return [[1]]
+    if "beta_cta_clicked" in query:
+        return [[1]]
     if "min(timestamp) as first_seen" in query:
         return [[2]]
     if "sum(duration)" in query:
@@ -23,6 +27,19 @@ def test_fetch_website_daily_raw_shape():
     assert raw["new_visitors"] == 2
     assert raw["total_dwell_seconds"] == 103
     assert raw["pageview_counts_by_path"] == {"/": 3, "/features/": 1, "/content-hub/": 1}
+    assert raw["signup_button_clicks"] == 1
+    assert raw["signup_button_clickers"] == 1
+
+
+def test_signup_click_filter_scopes_to_app_link_and_real_host():
+    with patch("sources.website_source._run", side_effect=_fake_query) as mocked:
+        from sources.website_source import _signup_button_clicks
+
+        _signup_button_clicks("1 = 1")
+    query = mocked.call_args[0][0]
+    assert "beta_cta_clicked" in query
+    assert "app.osoorganised.co.uk" in query
+    assert "osoorganised.co.uk" in query
 
 
 def test_total_dwell_seconds_none_when_no_sessions():

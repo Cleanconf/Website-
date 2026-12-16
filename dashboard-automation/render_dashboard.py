@@ -231,11 +231,13 @@ def _build_business(date_str: str) -> dict:
 def _build_beta(date_str: str) -> dict:
     stripe_range = get_raw_by_date_range("stripe", dates_between_inclusive_safe(date_str))
     posthog_range = get_raw_by_date_range("posthog", dates_between_inclusive_safe(date_str))
+    website_range = get_raw_by_date_range("website", dates_between_inclusive_safe(date_str))
     summary = get_dashboard_summary(date_str) or {}
     beta_insight = next((v for v in summary.get("views", []) if v["view"] == "beta"), None)
 
     today_posthog = posthog_range.get(date_str) or {}
     today_stripe = stripe_range.get(date_str) or {}
+    today_website_for_beta = website_range.get(date_str) or {}
 
     active_users = today_posthog.get("active_users")
     feature_coverage_users = today_posthog.get("feature_coverage_users") or {}
@@ -274,6 +276,8 @@ def _build_beta(date_str: str) -> dict:
         "paymentRecordingCounts": {"paidTicks": paid_ticks, "tasksCreated": tasks_created},
         "linaRemindersSentYesterday": today_posthog.get("lina_reminders_sent"),
         "sessionsPerUserWeekToDate": today_posthog.get("sessions_per_active_user_week_to_date"),
+        "signupButtonClicks": today_website_for_beta.get("signup_button_clicks"),
+        "signupButtonClickers": today_website_for_beta.get("signup_button_clickers"),
         "technical": {
             "acceptanceRate": acceptance_rate,
             "straightThroughRate": straight_through_rate,
