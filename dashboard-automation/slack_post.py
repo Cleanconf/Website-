@@ -11,7 +11,7 @@ import os
 
 import requests
 
-SOURCE_LABEL = {"stripe": "Stripe", "posthog": "PostHog", "meta": "Facebook/Instagram"}
+SOURCE_LABEL = {"stripe": "Stripe", "posthog": "PostHog", "meta": "Facebook/Instagram", "website": "Website (PostHog)"}
 
 
 def build_slack_message(

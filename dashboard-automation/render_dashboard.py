@@ -112,10 +112,20 @@ def _map_insights(insight_doc: dict | None) -> list[dict]:
     return out
 
 
+def _page_rows(counts: dict | None, limit: int, reverse: bool) -> list[dict] | None:
+    """Top or bottom `limit` {label, value} rows by raw pageview count - not a percentage breakdown, since 'most/least visited pages' is a ranking, not a share-of-total."""
+    if not counts:
+        return None
+    rows = sorted(({"label": path, "value": count} for path, count in counts.items()), key=lambda r: r["value"], reverse=not reverse)
+    return rows[:limit] or None
+
+
 def _build_business(date_str: str) -> dict:
     stripe_range = get_raw_by_date_range("stripe", dates_between_inclusive_safe(date_str))
     posthog_range = get_raw_by_date_range("posthog", dates_between_inclusive_safe(date_str))
     meta_range = get_raw_by_date_range("meta", dates_between_inclusive_safe(date_str))
+    website_range = get_raw_by_date_range("website", dates_between_inclusive_safe(date_str))
+    today_website = website_range.get(date_str) or {}
 
     stripe_rollup = _read_rollup("stripe", date_str)
     posthog_rollup = _read_rollup("posthog", date_str)
@@ -179,6 +189,7 @@ def _build_business(date_str: str) -> dict:
             "revenue": today_revenue,
             "failedPayments": _comparison_pair(stripe_range, date_str, "failed_payments"),
             "followersGained": {"v": followers_gained_today, "d1": None, "d7": None},
+            "websiteVisitors": _comparison_pair(website_range, date_str, "new_visitors"),
         },
         "insights": _map_insights(business_insight),
         "growth": _with_reason({
@@ -206,6 +217,14 @@ def _build_business(date_str: str) -> dict:
             "followers": meta_followers_rows,
             "usage": usage,
         }),
+        "website": {
+            "status": "watch",
+            "reason": "PostHog started tracking the website on 2026-12-16 - too little history yet to judge a direction, not a real problem.",
+            "totalVisitorsSinceLaunch": today_website.get("total_visitors_since_launch"),
+            "totalDwellSeconds": today_website.get("total_dwell_seconds"),
+            "mostVisitedPages": _page_rows(today_website.get("pageview_counts_by_path"), limit=5, reverse=False),
+            "leastVisitedPages": _page_rows(today_website.get("pageview_counts_by_path"), limit=5, reverse=True),
+        },
     }
 
 

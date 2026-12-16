@@ -505,7 +505,7 @@ function viewBusiness(){
     { label:"New paid sign-ups", src:"Stripe", kind:"abs", better:"up", fmt:int, ...d.today.newPaid },
     { label:"Revenue", src:"Stripe", kind:"abs", better:"up", fmt:gbp, ...d.today.revenue },
     { label:"Failed payments", src:"Stripe", kind:"abs", better:"down", fmt:int, ...d.today.failedPayments },
-    { label:"Website visitors", src:"PostHog website", kind:"pct", better:"up", fmt:int, v:null },
+    { label:"Website visitors", src:"PostHog website", kind:"abs", better:"up", fmt:int, ...d.today.websiteVisitors },
     { label:"Facebook + Instagram followers gained", src:"Meta", kind:"abs", better:"up", fmt:int, ...d.today.followersGained }
   ];
   const insights = d.insights;
@@ -547,16 +547,18 @@ function viewBusiness(){
             Delta(change("abs", f.month.prev, f.month.cur), "up", "vs LM", false)])) : `<p class="muted">${NA_VALUE}</p>`, true),
         UsageMetrics(d.marketing.usage)
       ] },
-    { id:"website", title:"Website", short:"Website", status:"watch", srcs:["PostHog website"],
-      reason:"Website tracking is moving to PostHog - not connected yet, no Google Analytics involved.",
+    { id:"website", title:"Website", short:"Website", status:d.website.status, srcs:["PostHog website"],
+      reason:d.website.reason,
       head: [
-        StatTile({label:"Total visitors since launch", src:"PostHog website", value:null}),
-        StatTile({label:"New visitors", src:"PostHog website", value:null}),
-        StatTile({label:"Total dwell time", src:"PostHog website", value:null})
+        StatTile({label:"Total visitors since launch", src:"PostHog website", value:d.website.totalVisitorsSinceLaunch == null ? null : String(d.website.totalVisitorsSinceLaunch)}),
+        StatTile({label:"New visitors, yesterday", src:"PostHog website", value:d.today.websiteVisitors.v == null ? null : String(d.today.websiteVisitors.v), deltas:[
+          {kind:"abs", better:"up", from:d.today.websiteVisitors.d1, to:d.today.websiteVisitors.v, when:"vs day before", verdict:true},
+          {kind:"abs", better:"up", from:d.today.websiteVisitors.d7, to:d.today.websiteVisitors.v, when:"vs same day last week", verdict:false}]}),
+        StatTile({label:"Total dwell time, yesterday", src:"PostHog website", value:d.website.totalDwellSeconds == null ? null : dur(d.website.totalDwellSeconds)})
       ],
       detail: [
-        ListTile("Most visited pages", "PostHog website", `<p class="muted">${NA_VALUE}</p>`),
-        ListTile("Least visited pages", "PostHog website", `<p class="muted">${NA_VALUE}</p>`)
+        ListTile("Most visited pages (since launch)", "PostHog website", d.website.mostVisitedPages ? BarList(d.website.mostVisitedPages.map(p => ({label:p.label, value:p.value, text:int(p.value)})), Math.max(...d.website.mostVisitedPages.map(p => p.value), 1)) : `<p class="muted">${NA_VALUE} - no pageviews yet.</p>`),
+        ListTile("Least visited pages (since launch)", "PostHog website", d.website.leastVisitedPages ? BarList(d.website.leastVisitedPages.map(p => ({label:p.label, value:p.value, text:int(p.value)})), Math.max(...d.website.leastVisitedPages.map(p => p.value), 1)) : `<p class="muted">${NA_VALUE} - no pageviews yet.</p>`)
       ] }
   ];
   return { today, insights, sections };
@@ -626,7 +628,7 @@ function viewBeta(){
         StatTile({label:"Straight-through processing rate, yesterday", src:"Stripe", value:d.technical.straightThroughRate == null ? null : pct(d.technical.straightThroughRate)}),
         ntb("Onboarding cycle time","PostHog webapp")] },
     { id:"website", title:"Website traffic", short:"Website", status:"watch", srcs:["PostHog website"],
-      reason:"Website tracking is moving to PostHog - not connected yet, no Google Analytics involved.",
+      reason:"PostHog is now tracking the website (see the Business view's Website section for overall figures) - these two specifically still need to know which path counts as 'the sign-up page' here.",
       head: [na("Visitors to the sign-up page","PostHog website"), na("Sign-up page dwell time","PostHog website")] }
   ];
   return { today, insights, sections };

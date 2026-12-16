@@ -1,39 +1,29 @@
 """
-Every query below is scoped to `properties.environment = 'production'`.
-That filter was written for the original project (265973, the "Default
-project" - see the step 0 audit), which mixed development, staging and
-production events together. Pointed at project 343072 from 2026-12-16 -
-not yet confirmed whether that project still needs the same filter or
-tags events differently; verify live data actually comes back non-zero
-before assuming this still applies unchanged.
+The OSO app's own PostHog project (POSTHOG_PROJECT_ID, currently 343072 -
+moved from the original 265973 "Default project" on 2026-12-16). Every
+query below is scoped to `properties.environment = 'production'`, since
+this project mixes development, staging and production events together;
+confirmed live after the 343072 move that real production data still
+comes back with this filter in place.
+
+The marketing website is tracked in a separate PostHog project entirely -
+see sources/website_source.py, not this file.
 """
 
 from __future__ import annotations
 
 import os
 
-import requests
-
 from date_utils import london_day_range_utc, london_week_start
-
-POSTHOG_API_HOST = "https://eu.posthog.com"
+from sources.posthog_client import run_hogql_query, to_hogql_timestamp
 
 
 def _run_hogql_query(query: str) -> list[list]:
-    project_id = os.environ["POSTHOG_PROJECT_ID"]
-    api_key = os.environ["POSTHOG_API_KEY"]
-    response = requests.post(
-        f"{POSTHOG_API_HOST}/api/projects/{project_id}/query/",
-        headers={"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"},
-        json={"query": {"kind": "HogQLQuery", "query": query}},
-        timeout=30,
-    )
-    response.raise_for_status()
-    return response.json().get("results", [])
+    return run_hogql_query(os.environ["POSTHOG_PROJECT_ID"], query)
 
 
 def _to_hogql_timestamp(instant) -> str:
-    return instant.strftime("%Y-%m-%d %H:%M:%S")
+    return to_hogql_timestamp(instant)
 
 
 def _count_event(event_name: str, in_window: str) -> int:
