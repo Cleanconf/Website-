@@ -1,7 +1,7 @@
 window.DASHBOARD_DATA = {
   "meta": {
-    "todayLabel": "Tuesday 15/12/2026",
-    "yesterdayLabel": "Monday 14/12/2026",
+    "todayLabel": "Wednesday 16/12/2026",
+    "yesterdayLabel": "Tuesday 15/12/2026",
     "runUsage": {
       "claudeCalls": 0
     }
@@ -10,26 +10,26 @@ window.DASHBOARD_DATA = {
     "today": {
       "newTrial": {
         "v": 0,
-        "d1": null,
+        "d1": 0,
         "d7": 0
       },
       "newPaid": {
-        "v": 1,
-        "d1": null,
+        "v": 0,
+        "d1": 1,
         "d7": 0
       },
       "revenue": {
         "v": 0.0,
-        "d1": null,
+        "d1": 0.0,
         "d7": 0.0
       },
       "failedPayments": {
         "v": 0,
-        "d1": null,
+        "d1": 0,
         "d7": 0
       },
       "followersGained": {
-        "v": null,
+        "v": 0,
         "d1": null,
         "d7": null
       }
@@ -99,9 +99,11 @@ window.DASHBOARD_DATA = {
           "10",
           "11",
           "12",
-          "14"
+          "14",
+          "15"
         ],
         "values": [
+          0,
           0,
           0,
           0,
@@ -170,7 +172,7 @@ window.DASHBOARD_DATA = {
           "total": 35,
           "week": {
             "cur": 35,
-            "prev": 33
+            "prev": 34
           },
           "month": {
             "cur": 35,
@@ -189,17 +191,17 @@ window.DASHBOARD_DATA = {
   "social": {
     "today": {
       "igFollowersGained": {
-        "v": null,
+        "v": 0,
         "d1": null,
         "d7": null
       },
       "igEngagementRate": {
-        "v": null,
+        "v": 2.857142857142857,
         "d1": null,
         "d7": null
       },
       "pageFollowersGained": {
-        "v": null,
+        "v": 0,
         "d1": null,
         "d7": null
       }
@@ -330,7 +332,7 @@ window.DASHBOARD_DATA = {
       "followers": {
         "now": 16,
         "vsYesterday": {
-          "from": null,
+          "from": 16,
           "to": 16
         },
         "vsLastWeek": {
@@ -342,48 +344,53 @@ window.DASHBOARD_DATA = {
       "engagementRate": null
     },
     "instagram": {
-      "status": "watch",
-      "reason": "No Instagram post yesterday.",
+      "status": "on",
+      "reason": "Instagram reach is not available with the current Meta permissions.",
       "followers": {
         "now": 35,
         "vsYesterday": {
-          "from": null,
+          "from": 35,
           "to": 35
         },
         "vsLastWeek": {
-          "from": 33,
+          "from": 34,
           "to": 35
         }
       },
-      "bestPost": null,
-      "engagementRate": null
+      "bestPost": {
+        "comments": 0,
+        "image_url": "https://scontent-sea5-2.cdninstagram.com/v/t51.71878-15/958151861_1180126374561212_3120105373631969252_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=ztdLlczaBSsQ7kNvwF7rFAE&_nc_oc=Ado2Xtq4bwFHBraXDDWoy__WWJLgO3WzYmciHZMjg_7dt_TERhRDyv89DEGfBVbPOC8&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=iZHdguIl4UvPorP24gLh6Q&_nc_tpa=Q5bMBQKcZ6v-3HMAH9qC_6msA_uv5DjGg3qiuxEF0SnYG86lTY_kfpo814Dd5migBAroGZ_YQOEsZDfmHw&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQVkEYF1eHhzn36kgksNJ9mlGOfCezYHTjzlL_-_jzL_tg&oe=6B286F63",
+        "likes": 1,
+        "permalink": "https://www.instagram.com/reel/Dg-wZpwo_nw/"
+      },
+      "engagementRate": 0.02857142857142857
     }
   },
   "beta": {
     "today": {
       "activeUsers": {
         "v": 0,
-        "d1": null,
+        "d1": 0,
         "d7": 0
       },
       "tasksTickedDone": {
         "v": 0,
-        "d1": null,
+        "d1": 0,
         "d7": 0
       },
       "paidTicks": {
         "v": 0,
-        "d1": null,
+        "d1": 0,
         "d7": 0
       },
       "clientsAdded": {
         "v": 0,
-        "d1": null,
+        "d1": 0,
         "d7": 0
       },
       "linaRemindersSent": {
         "v": 0,
-        "d1": null,
+        "d1": 0,
         "d7": 0
       }
     },
@@ -399,7 +406,7 @@ window.DASHBOARD_DATA = {
     "sessionsPerUserWeekToDate": null,
     "technical": {
       "acceptanceRate": null,
-      "straightThroughRate": 100.0
+      "straightThroughRate": null
     }
   }
 };
