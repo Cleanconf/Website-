@@ -1,9 +1,11 @@
 """
 Every query below is scoped to `properties.environment = 'production'`.
-The PostHog project currently holding real traffic (265973, confusingly
-named "Default project" - see the step 0 audit) mixes development, staging
-and production events together; filtering by `environment` is how
-production-only figures come out of it.
+That filter was written for the original project (265973, the "Default
+project" - see the step 0 audit), which mixed development, staging and
+production events together. Pointed at project 343072 from 2026-12-16 -
+not yet confirmed whether that project still needs the same filter or
+tags events differently; verify live data actually comes back non-zero
+before assuming this still applies unchanged.
 """
 
 from __future__ import annotations

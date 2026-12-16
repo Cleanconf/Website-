@@ -43,7 +43,7 @@ These are set once in this GitHub repository's **Settings -> Secrets and variabl
 | --- | --- | --- |
 | `STRIPE_DASHBOARD_KEY` | A **restricted, read-only** Stripe key | Stripe Dashboard -> Developers -> API keys -> "Create restricted key", read-only on Customers, Subscriptions, Charges, Invoices, Payment Intents, Disputes |
 | `POSTHOG_API_KEY` | A PostHog personal API key, ideally scoped read-only | PostHog -> Settings -> Personal API keys |
-| `POSTHOG_PROJECT_ID` | The PostHog project ID holding real app traffic | The number in the PostHog project URL (currently `265973`) |
+| `POSTHOG_PROJECT_ID` | The PostHog project ID holding real app traffic | The number in the PostHog project URL (currently `343072`) |
 | `META_PAGE_ID`, `META_PAGE_ACCESS_TOKEN`, `META_IG_USER_ID`, `META_IG_ACCESS_TOKEN` | The existing "Publisher" Meta system user token (reused from the content automation) | Already in `automation/.env` locally - copy the same four values in as GitHub secrets |
 | `SLACK_BOT_TOKEN` | The existing "OSO Content Review" Slack bot token (reused from the content automation) | Already in `automation/.env` locally - copy the same value in as a GitHub secret. Invite the bot to the dashboard Slack channel: `/invite @OSO Content Review` |
 | `SLACK_CHANNEL_ID` | The Slack channel ID for `#daily-dashboard-metrics` | Right-click the channel in Slack -> View channel details -> copy the Channel ID at the bottom |
