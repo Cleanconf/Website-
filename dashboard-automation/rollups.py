@@ -56,10 +56,19 @@ META_METRIC_KINDS = {
     "ig_followers": "last",
 }
 
+# total_visitors_since_launch (a cumulative counter, not a per-day flow),
+# total_dwell_seconds (already a daily total) and pageview_counts_by_path
+# (a breakdown dict) aren't listed - same reasoning as above, read
+# directly from the raw snapshot rather than rolled up.
+WEBSITE_METRIC_KINDS = {
+    "new_visitors": "sum",
+}
+
 METRIC_KINDS_BY_SOURCE = {
     "stripe": STRIPE_METRIC_KINDS,
     "posthog": POSTHOG_METRIC_KINDS,
     "meta": META_METRIC_KINDS,
+    "website": WEBSITE_METRIC_KINDS,
 }
 
 

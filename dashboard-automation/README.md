@@ -5,7 +5,7 @@
 Every morning at 06:00 UK time, a small program wakes up and:
 
 1. Asks Stripe for yesterday's money numbers (revenue, new paying customers, cancellations and why, failed payments).
-2. Asks PostHog (the app's analytics) for yesterday's trial sign-ups and website click-throughs.
+2. Asks PostHog for yesterday's app trial sign-ups and usage, and separately for the marketing website's own traffic (a different PostHog project from the app).
 3. Asks Facebook and Instagram for today's follower counts and yesterday's best Instagram post.
 4. Saves all of that, and works out how it compares to the day before, the same day last week, and the same point last month.
 5. Checks whether anything moved more than 15% away from its normal level over the last week.
@@ -13,7 +13,7 @@ Every morning at 06:00 UK time, a small program wakes up and:
 7. Writes `dashboard-data.js` - the real numbers that `dashboard.html` reads.
 8. Posts a short notice to Slack with a link to that page (no figures in the Slack message itself - see below).
 
-There's no website-traffic source at the moment: Google Analytics was deliberately taken out (website tracking is moving to PostHog instead), and PostHog doesn't track the website yet, only the app - see "Not built yet" below.
+Google Analytics was deliberately removed as a source; PostHog now tracks the website directly instead, from 2026-12-16 (project 367894, separate from the app's own project - see `sources/website_source.py`).
 
 It saves everything as plain files in `data/` in this folder, committed back into this repository each day - no database, nothing else to pay for or manage.
 
@@ -44,6 +44,7 @@ These are set once in this GitHub repository's **Settings -> Secrets and variabl
 | `STRIPE_DASHBOARD_KEY` | A **restricted, read-only** Stripe key | Stripe Dashboard -> Developers -> API keys -> "Create restricted key", read-only on Customers, Subscriptions, Charges, Invoices, Payment Intents, Disputes |
 | `POSTHOG_API_KEY` | A PostHog personal API key, ideally scoped read-only | PostHog -> Settings -> Personal API keys |
 | `POSTHOG_PROJECT_ID` | The PostHog project ID holding real app traffic | The number in the PostHog project URL (currently `343072`) |
+| `POSTHOG_WEBSITE_PROJECT_ID` | The PostHog project ID tracking the marketing website - a separate project from the app | The number in the PostHog project URL (currently `367894`, project name "Website") - uses the same `POSTHOG_API_KEY` above |
 | `META_PAGE_ID`, `META_PAGE_ACCESS_TOKEN`, `META_IG_USER_ID`, `META_IG_ACCESS_TOKEN` | The existing "Publisher" Meta system user token (reused from the content automation) | Already in `automation/.env` locally - copy the same four values in as GitHub secrets |
 | `SLACK_BOT_TOKEN` | The existing "OSO Content Review" Slack bot token (reused from the content automation) | Already in `automation/.env` locally - copy the same value in as a GitHub secret. Invite the bot to the dashboard Slack channel: `/invite @OSO Content Review` |
 | `SLACK_CHANNEL_ID` | The Slack channel ID for `#daily-dashboard-metrics` | Right-click the channel in Slack -> View channel details -> copy the Channel ID at the bottom |
@@ -64,8 +65,6 @@ Tick "dry_run" when running the workflow manually. It builds everything and logs
 - **Re-running a day that already ran**: by default the job skips a day it's already successfully fetched, so re-running is harmless. Pass `force` to make it re-fetch and overwrite.
 
 ## Not built yet
-
-**Website traffic.** Google Analytics was removed as a source (website tracking is moving to PostHog instead), but PostHog isn't tracking the website yet - only the app. Once PostHog is added to the website, a `posthog_source.py`-style query against website events can feed visitor/traffic metrics back into this job the same way the app's PostHog events already do.
 
 **Facebook reach, Facebook best post, and Instagram reach.** Followers work for both platforms, but these three do not, with the existing Meta token:
 

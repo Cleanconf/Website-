@@ -31,6 +31,7 @@ from slack_post import build_failure_notice, build_slack_message, post_to_slack
 from sources.meta_source import fetch_meta_daily_raw
 from sources.posthog_source import fetch_posthog_daily_raw
 from sources.stripe_source import fetch_stripe_daily_raw
+from sources.website_source import fetch_website_daily_raw
 from storage import (
     ensure_targets_config_exists,
     get_latest_good_raw,
@@ -45,7 +46,12 @@ from storage import (
     write_snapshot_and_update_series,
 )
 
-FETCHERS = {"stripe": fetch_stripe_daily_raw, "posthog": fetch_posthog_daily_raw, "meta": fetch_meta_daily_raw}
+FETCHERS = {
+    "stripe": fetch_stripe_daily_raw,
+    "posthog": fetch_posthog_daily_raw,
+    "meta": fetch_meta_daily_raw,
+    "website": fetch_website_daily_raw,
+}
 SOURCE_RETRIES = 2  # up to 2 retries (3 attempts total) with backoff.
 SOURCE_TIMEOUT_SECONDS = 30
 
@@ -62,8 +68,9 @@ def _slack_paused(today_london_date: str) -> bool:
 
 # A reasonable first cut at Business overview's headline numbers, spanning
 # both sources. Will likely change once the full dashboard design (not just
-# the design principles) is available. No website-traffic headline for now -
-# GA4 was removed, and PostHog isn't tracking the website yet (see README).
+# the design principles) is available. No website-traffic headline here -
+# that lives in its own "website" source/section (PostHog now tracks the
+# site directly, GA4 was removed entirely), not folded into this view.
 BUSINESS_OVERVIEW_HEADLINES = [
     {"key": "revenue_pence", "label": "Revenue", "source": "stripe", "formatter": format_pence},
     {"key": "new_paid_sign_ups", "label": "New paid sign-ups", "source": "stripe", "formatter": format_count},
@@ -85,7 +92,11 @@ VIEWS = [
     {"id": "business_overview", "label": "Business overview", "sources": ["stripe", "posthog"], "headlines": BUSINESS_OVERVIEW_HEADLINES},
     {"id": "social_media", "label": "Social media", "sources": ["meta"], "headlines": SOCIAL_MEDIA_HEADLINES},
 ]
-DASHBOARD_SOURCES = sorted({source for view in VIEWS for source in view["sources"]})
+# "website" isn't part of either view's Claude-insight generation (no
+# business decision is hanging on it yet) - it's included here directly so
+# it still gets fetched, stored and stale-checked through the same
+# generic machinery as everything else.
+DASHBOARD_SOURCES = sorted({source for view in VIEWS for source in view["sources"]} | {"website"})
 
 
 def _with_retries(fn, retries: int, base_delay_seconds: float = 1.0):
