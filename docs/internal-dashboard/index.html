@@ -628,8 +628,11 @@ function viewBeta(){
         StatTile({label:"Straight-through processing rate, yesterday", src:"Stripe", value:d.technical.straightThroughRate == null ? null : pct(d.technical.straightThroughRate)}),
         ntb("Onboarding cycle time","PostHog webapp")] },
     { id:"website", title:"Website traffic", short:"Website", status:"watch", srcs:["PostHog website"],
-      reason:"PostHog is now tracking the website (see the Business view's Website section for overall figures) - these two specifically still need to know which path counts as 'the sign-up page' here.",
-      head: [na("Visitors to the sign-up page","PostHog website"), na("Sign-up page dwell time","PostHog website")] }
+      reason:"There's no dedicated sign-up page - sign-up happens through 'Join the Beta' style buttons on the site that link straight to the app. These track clicks on those buttons instead (see the Business view's Website section for overall site figures).",
+      head: [
+        StatTile({label:"Sign-up button clicks, yesterday", src:"PostHog website", value:d.signupButtonClicks == null ? null : String(d.signupButtonClicks)}),
+        StatTile({label:"Visitors who clicked a sign-up button, yesterday", src:"PostHog website", value:d.signupButtonClickers == null ? null : String(d.signupButtonClickers)})
+      ] }
   ];
   return { today, insights, sections };
 }

@@ -268,35 +268,35 @@ window.DASHBOARD_DATA = {
           "handle": "@get.zenmaid",
           "platform": "Instagram",
           "link": "https://www.instagram.com/get.zenmaid/",
-          "note": "Ranked first overall - near-daily posting, real owners on camera"
+          "note": "Ranked first overall - near-daily posting continues. 4,647 followers, 3,967 posts (was 4,640/3,915 on 19/11) - about 52 new posts in 4 weeks."
         },
         {
           "name": "Squeegee",
           "handle": "@squeeg.ee",
           "platform": "Instagram",
           "link": "https://www.instagram.com/squeeg.ee/",
-          "note": "About 2 posts a week"
+          "note": "About 2 posts a week, steady. 3,260 followers, 440 posts (was 3,261/431 on 19/11)."
         },
         {
           "name": "CleanFlow",
           "handle": "@getcleanflow",
           "platform": "Instagram",
           "link": "https://www.instagram.com/getcleanflow/",
-          "note": "Silent since 23/06/2026 - thin presence"
+          "note": "Still silent since 23/06/2026 - 15 posts, unchanged. Instagram still shows 0 followers on a second check (19/11 and 16/12) - a genuinely reproducible display issue, not a one-off."
         },
         {
           "name": "Fresha",
           "handle": "@fresha",
           "platform": "Instagram",
           "link": "https://www.instagram.com/fresha/",
-          "note": "Format reference only - beauty marketplace, not a direct rival"
+          "note": "Format reference only - beauty marketplace, not a direct rival. Still posting almost daily: 88.4K followers, 1,385 posts (was 87.2K/1,366 on 19/11)."
         },
         {
           "name": "CleanRoster (Lee Berry)",
           "handle": null,
           "platform": "Facebook group posts",
           "link": null,
-          "note": "Closest positioning to OSO - solo cleaner pricing argument vs ZenMaid. No Facebook Page found"
+          "note": "Closest positioning to OSO - solo cleaner pricing argument vs ZenMaid. No Facebook Page found - nothing to re-check, no profile link exists"
         }
       ],
       "influencers": [
@@ -305,80 +305,80 @@ window.DASHBOARD_DATA = {
           "handle": "@doctordust.uk",
           "platform": "Instagram",
           "link": "https://www.instagram.com/doctordust.uk/",
-          "note": "Working London cleaner - learn, then engage"
+          "note": "Working London cleaner - learn, then engage. 67.4K followers, 489 posts (was 66.1K, no post count recorded before)."
         },
         {
           "name": "DCBN (Domestic Cleaning Business Network)",
           "handle": "@dcbn.uk",
           "platform": "Instagram",
           "link": "https://www.instagram.com/dcbn.uk/",
-          "note": "Trade association - partner or engage"
+          "note": "Trade association - partner or engage. 2,144 followers, 1,715 posts (was 2,136/1,617)."
         },
         {
           "name": "Ilze Whiteman, The Cleaning Coach",
           "handle": null,
           "platform": "Instagram",
           "link": "https://www.instagram.com/thecleaningcoach/",
-          "note": "Coaching for owners, mostly team-based"
+          "note": "Coaching for owners, mostly team-based. 1,155 followers, 676 posts (was 1,163 - small, normal dip)."
         },
         {
           "name": "Nicola Lewis",
           "handle": "@thisgirlcanorganise",
           "platform": "Instagram",
           "link": "https://www.instagram.com/thisgirlcanorganise/",
-          "note": "Learn only - too large (226K)"
+          "note": "Learn only - too large. 227K followers, 1,734 posts (was 226K) - still too large to be a realistic engagement target."
         },
         {
           "name": "Cleaning with Mario",
           "handle": "@cleaning_with_mario",
           "platform": "Instagram",
           "link": "https://www.instagram.com/cleaning_with_mario/",
-          "note": "Scotland - home hints and tips"
+          "note": "Scotland - home hints and tips. 151K followers, 797 posts - flat since 19/11."
         },
         {
           "name": "Mother_Rendall",
           "handle": null,
           "platform": "Instagram",
           "link": "https://www.instagram.com/mother_rendall/",
-          "note": "Scotland - householder audience"
+          "note": "Scotland - householder audience. 30.2K followers, 43 posts (was 29.9K)."
         },
         {
           "name": "Amanda Hughes",
           "handle": "@amandahughes.uk",
           "platform": "Instagram",
           "link": "https://www.instagram.com/amandahughes.uk/",
-          "note": "Closest in size to OSO - engage, then partner"
+          "note": "Closest in size to OSO - engage, then partner. 5,231 followers, 1,574 posts (was 5,127) - real, steady growth."
         },
         {
           "name": "Louise Brogan",
           "handle": "@louisebrogan_",
           "platform": "Instagram",
           "link": "https://www.instagram.com/louisebrogan_/",
-          "note": "Belfast - small business visibility coaching"
+          "note": "Belfast - small business visibility coaching. 3,076 followers, 1,900 posts (was 2,954) - real growth."
         },
         {
           "name": "Suz Bird, Bird & Emmy",
           "handle": "@suzabird",
           "platform": "Instagram",
           "link": "https://www.instagram.com/suzabird/",
-          "note": "Fills the Scotland gap - engage"
+          "note": "Fills the Scotland gap - engage. 2,105 followers, 1,063 posts (was 2,095/1,058)."
         },
         {
           "name": "Helen Young, Solo Cleaners Support",
           "handle": null,
           "platform": "Facebook group",
           "link": "https://www.facebook.com/groups/solocleaners",
-          "note": "16.8K members - no ads/spam/DMs, engage openly first"
+          "note": "17.3K members, +85 in the last week, 351 posts in the last month - genuinely active (was 16.8K on 19/11). No ads/spam/DMs, engage openly first. Group has renamed again, now just 'Solo Cleaners (R) group'."
         },
         {
           "name": "Ann Russell",
           "handle": "@annrussell03",
           "platform": "TikTok",
           "link": "https://www.tiktok.com/@annrussell03",
-          "note": "3M followers - learn (format inspiration only)"
+          "note": "3.1M followers, 104.6M likes (was 3M/104.1M) - learn (format inspiration only)."
         }
       ],
-      "updated": "2026-11-19"
+      "updated": "2026-12-16"
     },
     "facebook": {
       "status": "watch",
@@ -413,7 +413,7 @@ window.DASHBOARD_DATA = {
       },
       "bestPost": {
         "comments": 0,
-        "image_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.71878-15/958151861_1180126374561212_3120105373631969252_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=ztdLlczaBSsQ7kNvwGrZRm0&_nc_oc=AdqfVWKXijDxxKbBQ2NL8c2Q3CeJMBEK0X6fQBtdDWm9hcYpZIDRdIGB1GvYIP-q7NA&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=-eZ4EPr1cix6HXJRj1EaoQ&_nc_tpa=Q5bMBQLb3oRA_NhKD2197I1n5wAd-7q0YlVZOEwOCpWY4rc85RUsJmoJwpCcevsl36Io2sLRQ-aHfh5ejw&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQUKHn05c9y0QVm40FuJcjtkrI57THyolsbN17TyUg9_Xg&oe=6B28A7A3",
+        "image_url": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/958151861_1180126374561212_3120105373631969252_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=ztdLlczaBSsQ7kNvwGi7thS&_nc_oc=AdphwJfOcYqS_hS-0b47mum3VRrSRrQ2dz34F2lb3u4MaIoP3S8azU-I96VpWeKyg9g&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=G-De2di8r8lNa1A0RdOZZg&_nc_tpa=Q5bMBQIWYFb729Uz23LZulwq8qgkv7HFEJ7ymYLxV0OmFrCjLPqa2VVCuuLUn8umI5a_BHTJrJu_pyFYiA&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQW_UWEq6J2ReqVbmJNNcJtkc3ubWweboD4VzCqZtgcTAg&oe=6B28A7A3",
         "likes": 1,
         "permalink": "https://www.instagram.com/reel/Dg-wZpwo_nw/"
       },
@@ -479,6 +479,8 @@ window.DASHBOARD_DATA = {
     },
     "linaRemindersSentYesterday": 0,
     "sessionsPerUserWeekToDate": 3.0,
+    "signupButtonClicks": 0,
+    "signupButtonClickers": 0,
     "technical": {
       "acceptanceRate": null,
       "straightThroughRate": null

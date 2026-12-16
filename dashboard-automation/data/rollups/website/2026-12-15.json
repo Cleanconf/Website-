@@ -6,6 +6,18 @@
       "change_percent": null,
       "previous_value": null,
       "value": null
+    },
+    "signup_button_clickers": {
+      "change": null,
+      "change_percent": null,
+      "previous_value": null,
+      "value": null
+    },
+    "signup_button_clicks": {
+      "change": null,
+      "change_percent": null,
+      "previous_value": null,
+      "value": null
     }
   },
   "source": "website",
@@ -23,10 +35,50 @@
         "previous_value": null,
         "value": 0
       }
+    },
+    "signup_button_clickers": {
+      "vs_last_week": {
+        "change": null,
+        "change_percent": null,
+        "previous_value": null,
+        "value": 0
+      },
+      "vs_yesterday": {
+        "change": null,
+        "change_percent": null,
+        "previous_value": null,
+        "value": 0
+      }
+    },
+    "signup_button_clicks": {
+      "vs_last_week": {
+        "change": null,
+        "change_percent": null,
+        "previous_value": null,
+        "value": 0
+      },
+      "vs_yesterday": {
+        "change": null,
+        "change_percent": null,
+        "previous_value": null,
+        "value": 0
+      }
     }
   },
   "week_to_date": {
     "new_visitors": {
+      "change": null,
+      "change_percent": null,
+      "previous_value": null,
+      "value": null
+    },
+    "signup_button_clickers": {
+      "change": null,
+      "change_percent": null,
+      "previous_value": null,
+      "value": null
+    },
+    "signup_button_clicks": {
       "change": null,
       "change_percent": null,
       "previous_value": null,
