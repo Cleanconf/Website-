@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-16",
-  "source_note": "Competitors re-checked live on 2026-12-16 (direct Instagram visits). Influencers list still from social-research-brief-nov-dec-2026.md, not re-checked this round. Update this file by hand when new research is done - not part of the daily automated pull.",
+  "source_note": "Competitors and influencers both re-checked live on 2026-12-16 (direct Instagram/Facebook/TikTok visits). Update this file by hand when new research is done - not part of the daily automated pull.",
   "competitors": [
     { "name": "ZenMaid", "handle": "@get.zenmaid", "platform": "Instagram", "link": "https://www.instagram.com/get.zenmaid/", "note": "Ranked first overall - near-daily posting continues. 4,647 followers, 3,967 posts (was 4,640/3,915 on 19/11) - about 52 new posts in 4 weeks." },
     { "name": "Squeegee", "handle": "@squeeg.ee", "platform": "Instagram", "link": "https://www.instagram.com/squeeg.ee/", "note": "About 2 posts a week, steady. 3,260 followers, 440 posts (was 3,261/431 on 19/11)." },
@@ -9,16 +9,16 @@
     { "name": "CleanRoster (Lee Berry)", "handle": null, "platform": "Facebook group posts", "link": null, "note": "Closest positioning to OSO - solo cleaner pricing argument vs ZenMaid. No Facebook Page found - nothing to re-check, no profile link exists" }
   ],
   "influencers": [
-    { "name": "Doctor Dust", "handle": "@doctordust.uk", "platform": "Instagram", "link": "https://www.instagram.com/doctordust.uk/", "note": "Working London cleaner - learn, then engage" },
-    { "name": "DCBN (Domestic Cleaning Business Network)", "handle": "@dcbn.uk", "platform": "Instagram", "link": "https://www.instagram.com/dcbn.uk/", "note": "Trade association - partner or engage" },
-    { "name": "Ilze Whiteman, The Cleaning Coach", "handle": null, "platform": "Instagram", "link": "https://www.instagram.com/thecleaningcoach/", "note": "Coaching for owners, mostly team-based" },
-    { "name": "Nicola Lewis", "handle": "@thisgirlcanorganise", "platform": "Instagram", "link": "https://www.instagram.com/thisgirlcanorganise/", "note": "Learn only - too large (226K)" },
-    { "name": "Cleaning with Mario", "handle": "@cleaning_with_mario", "platform": "Instagram", "link": "https://www.instagram.com/cleaning_with_mario/", "note": "Scotland - home hints and tips" },
-    { "name": "Mother_Rendall", "handle": null, "platform": "Instagram", "link": "https://www.instagram.com/mother_rendall/", "note": "Scotland - householder audience" },
-    { "name": "Amanda Hughes", "handle": "@amandahughes.uk", "platform": "Instagram", "link": "https://www.instagram.com/amandahughes.uk/", "note": "Closest in size to OSO - engage, then partner" },
-    { "name": "Louise Brogan", "handle": "@louisebrogan_", "platform": "Instagram", "link": "https://www.instagram.com/louisebrogan_/", "note": "Belfast - small business visibility coaching" },
-    { "name": "Suz Bird, Bird & Emmy", "handle": "@suzabird", "platform": "Instagram", "link": "https://www.instagram.com/suzabird/", "note": "Fills the Scotland gap - engage" },
-    { "name": "Helen Young, Solo Cleaners Support", "handle": null, "platform": "Facebook group", "link": "https://www.facebook.com/groups/solocleaners", "note": "16.8K members - no ads/spam/DMs, engage openly first" },
-    { "name": "Ann Russell", "handle": "@annrussell03", "platform": "TikTok", "link": "https://www.tiktok.com/@annrussell03", "note": "3M followers - learn (format inspiration only)" }
+    { "name": "Doctor Dust", "handle": "@doctordust.uk", "platform": "Instagram", "link": "https://www.instagram.com/doctordust.uk/", "note": "Working London cleaner - learn, then engage. 67.4K followers, 489 posts (was 66.1K, no post count recorded before)." },
+    { "name": "DCBN (Domestic Cleaning Business Network)", "handle": "@dcbn.uk", "platform": "Instagram", "link": "https://www.instagram.com/dcbn.uk/", "note": "Trade association - partner or engage. 2,144 followers, 1,715 posts (was 2,136/1,617)." },
+    { "name": "Ilze Whiteman, The Cleaning Coach", "handle": null, "platform": "Instagram", "link": "https://www.instagram.com/thecleaningcoach/", "note": "Coaching for owners, mostly team-based. 1,155 followers, 676 posts (was 1,163 - small, normal dip)." },
+    { "name": "Nicola Lewis", "handle": "@thisgirlcanorganise", "platform": "Instagram", "link": "https://www.instagram.com/thisgirlcanorganise/", "note": "Learn only - too large. 227K followers, 1,734 posts (was 226K) - still too large to be a realistic engagement target." },
+    { "name": "Cleaning with Mario", "handle": "@cleaning_with_mario", "platform": "Instagram", "link": "https://www.instagram.com/cleaning_with_mario/", "note": "Scotland - home hints and tips. 151K followers, 797 posts - flat since 19/11." },
+    { "name": "Mother_Rendall", "handle": null, "platform": "Instagram", "link": "https://www.instagram.com/mother_rendall/", "note": "Scotland - householder audience. 30.2K followers, 43 posts (was 29.9K)." },
+    { "name": "Amanda Hughes", "handle": "@amandahughes.uk", "platform": "Instagram", "link": "https://www.instagram.com/amandahughes.uk/", "note": "Closest in size to OSO - engage, then partner. 5,231 followers, 1,574 posts (was 5,127) - real, steady growth." },
+    { "name": "Louise Brogan", "handle": "@louisebrogan_", "platform": "Instagram", "link": "https://www.instagram.com/louisebrogan_/", "note": "Belfast - small business visibility coaching. 3,076 followers, 1,900 posts (was 2,954) - real growth." },
+    { "name": "Suz Bird, Bird & Emmy", "handle": "@suzabird", "platform": "Instagram", "link": "https://www.instagram.com/suzabird/", "note": "Fills the Scotland gap - engage. 2,105 followers, 1,063 posts (was 2,095/1,058)." },
+    { "name": "Helen Young, Solo Cleaners Support", "handle": null, "platform": "Facebook group", "link": "https://www.facebook.com/groups/solocleaners", "note": "17.3K members, +85 in the last week, 351 posts in the last month - genuinely active (was 16.8K on 19/11). No ads/spam/DMs, engage openly first. Group has renamed again, now just 'Solo Cleaners (R) group'." },
+    { "name": "Ann Russell", "handle": "@annrussell03", "platform": "TikTok", "link": "https://www.tiktok.com/@annrussell03", "note": "3.1M followers, 104.6M likes (was 3M/104.1M) - learn (format inspiration only)." }
   ]
 }
