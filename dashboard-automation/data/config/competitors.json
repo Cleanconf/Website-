@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-19",
-  "source_note": "From social-research-brief-nov-dec-2026.md. Update this file by hand when new research is done - not part of the daily automated pull.",
+  "updated": "2026-12-16",
+  "source_note": "Competitors re-checked live on 2026-12-16 (direct Instagram visits). Influencers list still from social-research-brief-nov-dec-2026.md, not re-checked this round. Update this file by hand when new research is done - not part of the daily automated pull.",
   "competitors": [
-    { "name": "ZenMaid", "handle": "@get.zenmaid", "platform": "Instagram", "link": "https://www.instagram.com/get.zenmaid/", "note": "Ranked first overall - near-daily posting, real owners on camera" },
-    { "name": "Squeegee", "handle": "@squeeg.ee", "platform": "Instagram", "link": "https://www.instagram.com/squeeg.ee/", "note": "About 2 posts a week" },
-    { "name": "CleanFlow", "handle": "@getcleanflow", "platform": "Instagram", "link": "https://www.instagram.com/getcleanflow/", "note": "Silent since 23/06/2026 - thin presence" },
-    { "name": "Fresha", "handle": "@fresha", "platform": "Instagram", "link": "https://www.instagram.com/fresha/", "note": "Format reference only - beauty marketplace, not a direct rival" },
-    { "name": "CleanRoster (Lee Berry)", "handle": null, "platform": "Facebook group posts", "link": null, "note": "Closest positioning to OSO - solo cleaner pricing argument vs ZenMaid. No Facebook Page found" }
+    { "name": "ZenMaid", "handle": "@get.zenmaid", "platform": "Instagram", "link": "https://www.instagram.com/get.zenmaid/", "note": "Ranked first overall - near-daily posting continues. 4,647 followers, 3,967 posts (was 4,640/3,915 on 19/11) - about 52 new posts in 4 weeks." },
+    { "name": "Squeegee", "handle": "@squeeg.ee", "platform": "Instagram", "link": "https://www.instagram.com/squeeg.ee/", "note": "About 2 posts a week, steady. 3,260 followers, 440 posts (was 3,261/431 on 19/11)." },
+    { "name": "CleanFlow", "handle": "@getcleanflow", "platform": "Instagram", "link": "https://www.instagram.com/getcleanflow/", "note": "Still silent since 23/06/2026 - 15 posts, unchanged. Instagram still shows 0 followers on a second check (19/11 and 16/12) - a genuinely reproducible display issue, not a one-off." },
+    { "name": "Fresha", "handle": "@fresha", "platform": "Instagram", "link": "https://www.instagram.com/fresha/", "note": "Format reference only - beauty marketplace, not a direct rival. Still posting almost daily: 88.4K followers, 1,385 posts (was 87.2K/1,366 on 19/11)." },
+    { "name": "CleanRoster (Lee Berry)", "handle": null, "platform": "Facebook group posts", "link": null, "note": "Closest positioning to OSO - solo cleaner pricing argument vs ZenMaid. No Facebook Page found - nothing to re-check, no profile link exists" }
   ],
   "influencers": [
     { "name": "Doctor Dust", "handle": "@doctordust.uk", "platform": "Instagram", "link": "https://www.instagram.com/doctordust.uk/", "note": "Working London cleaner - learn, then engage" },
