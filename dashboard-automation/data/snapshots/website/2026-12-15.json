@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-15",
+  "error": null,
+  "raw": {
+    "new_visitors": 0,
+    "pageview_counts_by_path": {
+      "/": 3,
+      "/content-hub/": 1,
+      "/features/": 1
+    },
+    "total_dwell_seconds": 0,
+    "total_visitors_since_launch": 2
+  },
+  "source": "website",
+  "status": "ok"
+}

@@ -32,6 +32,11 @@ window.DASHBOARD_DATA = {
         "v": 0,
         "d1": null,
         "d7": null
+      },
+      "websiteVisitors": {
+        "v": 0,
+        "d1": null,
+        "d7": null
       }
     },
     "insights": [],
@@ -201,6 +206,40 @@ window.DASHBOARD_DATA = {
         ]
       },
       "reason": "On target - nothing needs attention here right now."
+    },
+    "website": {
+      "status": "watch",
+      "reason": "PostHog started tracking the website on 2026-12-16 - too little history yet to judge a direction, not a real problem.",
+      "totalVisitorsSinceLaunch": 2,
+      "totalDwellSeconds": 0,
+      "mostVisitedPages": [
+        {
+          "label": "/",
+          "value": 3
+        },
+        {
+          "label": "/content-hub/",
+          "value": 1
+        },
+        {
+          "label": "/features/",
+          "value": 1
+        }
+      ],
+      "leastVisitedPages": [
+        {
+          "label": "/content-hub/",
+          "value": 1
+        },
+        {
+          "label": "/features/",
+          "value": 1
+        },
+        {
+          "label": "/",
+          "value": 3
+        }
+      ]
     }
   },
   "social": {
@@ -374,7 +413,7 @@ window.DASHBOARD_DATA = {
       },
       "bestPost": {
         "comments": 0,
-        "image_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.71878-15/958151861_1180126374561212_3120105373631969252_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=ztdLlczaBSsQ7kNvwFCUthd&_nc_oc=AdoDBIK3RHFMneNrlplxsLPgeWOYhsMIKTBbsqJ91CkQ1ykWOhDsXgcLtiL0tad5vns&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=MIH4O8fWucCcGbcYr6pc9A&_nc_tpa=Q5bMBQIlaqxkO7SBLLuR3BGJhChwrW2QtXUTmQjfbwDU2ksj371nxu4MKwqDKAAVhF1gACFPdhBmSA3aoA&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQUQIyIj0970foAw_v_wVWfKMaN5_WedCEfnXxm9xCp5eQ&oe=6B28A7A3",
+        "image_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.71878-15/958151861_1180126374561212_3120105373631969252_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=ztdLlczaBSsQ7kNvwGrZRm0&_nc_oc=AdqfVWKXijDxxKbBQ2NL8c2Q3CeJMBEK0X6fQBtdDWm9hcYpZIDRdIGB1GvYIP-q7NA&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=-eZ4EPr1cix6HXJRj1EaoQ&_nc_tpa=Q5bMBQLb3oRA_NhKD2197I1n5wAd-7q0YlVZOEwOCpWY4rc85RUsJmoJwpCcevsl36Io2sLRQ-aHfh5ejw&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQUKHn05c9y0QVm40FuJcjtkrI57THyolsbN17TyUg9_Xg&oe=6B28A7A3",
         "likes": 1,
         "permalink": "https://www.instagram.com/reel/Dg-wZpwo_nw/"
       },

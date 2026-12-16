@@ -7,6 +7,7 @@
   "source_statuses": {
     "meta": "ok",
     "posthog": "ok",
-    "stripe": "ok"
+    "stripe": "ok",
+    "website": "ok"
   }
 }

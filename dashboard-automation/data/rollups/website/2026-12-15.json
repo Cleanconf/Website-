@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-15",
+  "month_to_date": {
+    "new_visitors": {
+      "change": null,
+      "change_percent": null,
+      "previous_value": null,
+      "value": null
+    }
+  },
+  "source": "website",
+  "today": {
+    "new_visitors": {
+      "vs_last_week": {
+        "change": null,
+        "change_percent": null,
+        "previous_value": null,
+        "value": 0
+      },
+      "vs_yesterday": {
+        "change": null,
+        "change_percent": null,
+        "previous_value": null,
+        "value": 0
+      }
+    }
+  },
+  "week_to_date": {
+    "new_visitors": {
+      "change": null,
+      "change_percent": null,
+      "previous_value": null,
+      "value": null
+    }
+  }
+}

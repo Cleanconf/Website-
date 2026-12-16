@@ -1,0 +1,11 @@
+{
+  "months": [
+    {
+      "month": "2026-12",
+      "values": {
+        "new_visitors": 0
+      }
+    }
+  ],
+  "source": "website"
+}
