@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-16",
+  "month_to_date": {
+    "ig_followers": {
+      "change": null,
+      "change_percent": null,
+      "previous_value": null,
+      "value": 36
+    },
+    "page_followers": {
+      "change": null,
+      "change_percent": null,
+      "previous_value": null,
+      "value": 17
+    }
+  },
+  "source": "meta",
+  "today": {
+    "ig_followers": {
+      "vs_last_week": {
+        "change": 1,
+        "change_percent": 2.857142857142857,
+        "previous_value": 35,
+        "value": 36
+      },
+      "vs_yesterday": {
+        "change": 1,
+        "change_percent": 2.857142857142857,
+        "previous_value": 35,
+        "value": 36
+      }
+    },
+    "page_followers": {
+      "vs_last_week": {
+        "change": 2,
+        "change_percent": 13.333333333333334,
+        "previous_value": 15,
+        "value": 17
+      },
+      "vs_yesterday": {
+        "change": 1,
+        "change_percent": 6.25,
+        "previous_value": 16,
+        "value": 17
+      }
+    }
+  },
+  "week_to_date": {
+    "ig_followers": {
+      "change": 1,
+      "change_percent": 2.857142857142857,
+      "previous_value": 35,
+      "value": 36
+    },
+    "page_followers": {
+      "change": 2,
+      "change_percent": 13.333333333333334,
+      "previous_value": 15,
+      "value": 17
+    }
+  }
+}

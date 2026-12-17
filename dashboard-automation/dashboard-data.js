@@ -1,7 +1,7 @@
 window.DASHBOARD_DATA = {
   "meta": {
-    "todayLabel": "Wednesday 16/12/2026",
-    "yesterdayLabel": "Tuesday 15/12/2026",
+    "todayLabel": "Thursday 17/12/2026",
+    "yesterdayLabel": "Wednesday 16/12/2026",
     "runUsage": {
       "claudeCalls": 0
     }
@@ -15,7 +15,7 @@ window.DASHBOARD_DATA = {
       },
       "newPaid": {
         "v": 0,
-        "d1": 1,
+        "d1": 0,
         "d7": 0
       },
       "revenue": {
@@ -29,13 +29,13 @@ window.DASHBOARD_DATA = {
         "d7": 0
       },
       "followersGained": {
-        "v": 0,
+        "v": 2,
         "d1": null,
         "d7": null
       },
       "websiteVisitors": {
         "v": 0,
-        "d1": null,
+        "d1": 0,
         "d7": null
       }
     },
@@ -105,9 +105,11 @@ window.DASHBOARD_DATA = {
           "11",
           "12",
           "14",
-          "15"
+          "15",
+          "16"
         ],
         "values": [
+          0,
           0,
           0,
           0,
@@ -162,48 +164,33 @@ window.DASHBOARD_DATA = {
       "followers": [
         {
           "channel": "Facebook",
-          "total": 16,
+          "total": 17,
           "week": {
-            "cur": 16,
+            "cur": 17,
             "prev": 15
           },
           "month": {
-            "cur": 16,
+            "cur": 17,
             "prev": null
           }
         },
         {
           "channel": "Instagram",
-          "total": 35,
+          "total": 36,
           "week": {
-            "cur": 35,
-            "prev": 34
+            "cur": 36,
+            "prev": 35
           },
           "month": {
-            "cur": 35,
+            "cur": 36,
             "prev": null
           }
         }
       ],
       "usage": {
-        "hourOfDay": [
-          {
-            "label": "17:00",
-            "value": 100.0
-          }
-        ],
-        "device": [
-          {
-            "label": "Desktop",
-            "value": 100.0
-          }
-        ],
-        "platform": [
-          {
-            "label": "Mac OS X",
-            "value": 100.0
-          }
-        ]
+        "hourOfDay": null,
+        "device": null,
+        "platform": null
       },
       "reason": "On target - nothing needs attention here right now."
     },
@@ -245,17 +232,17 @@ window.DASHBOARD_DATA = {
   "social": {
     "today": {
       "igFollowersGained": {
-        "v": 0,
+        "v": 1,
         "d1": null,
         "d7": null
       },
       "igEngagementRate": {
-        "v": 2.857142857142857,
+        "v": 0.0,
         "d1": null,
         "d7": null
       },
       "pageFollowersGained": {
-        "v": 0,
+        "v": 1,
         "d1": null,
         "d7": null
       }
@@ -384,14 +371,14 @@ window.DASHBOARD_DATA = {
       "status": "watch",
       "reason": "Facebook best post, engagement rate and reach are not available with the current Meta permissions.",
       "followers": {
-        "now": 16,
+        "now": 17,
         "vsYesterday": {
           "from": 16,
-          "to": 16
+          "to": 17
         },
         "vsLastWeek": {
           "from": 15,
-          "to": 16
+          "to": 17
         }
       },
       "bestPost": null,
@@ -401,30 +388,30 @@ window.DASHBOARD_DATA = {
       "status": "on",
       "reason": "Instagram reach is not available with the current Meta permissions.",
       "followers": {
-        "now": 35,
+        "now": 36,
         "vsYesterday": {
           "from": 35,
-          "to": 35
+          "to": 36
         },
         "vsLastWeek": {
-          "from": 34,
-          "to": 35
+          "from": 35,
+          "to": 36
         }
       },
       "bestPost": {
         "comments": 0,
-        "image_url": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/958151861_1180126374561212_3120105373631969252_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=ztdLlczaBSsQ7kNvwGi7thS&_nc_oc=AdphwJfOcYqS_hS-0b47mum3VRrSRrQ2dz34F2lb3u4MaIoP3S8azU-I96VpWeKyg9g&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=G-De2di8r8lNa1A0RdOZZg&_nc_tpa=Q5bMBQIWYFb729Uz23LZulwq8qgkv7HFEJ7ymYLxV0OmFrCjLPqa2VVCuuLUn8umI5a_BHTJrJu_pyFYiA&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQW_UWEq6J2ReqVbmJNNcJtkc3ubWweboD4VzCqZtgcTAg&oe=6B28A7A3",
-        "likes": 1,
-        "permalink": "https://www.instagram.com/reel/Dg-wZpwo_nw/"
+        "image_url": "https://scontent-dfw5-1.cdninstagram.com/v/t51.71878-15/962250448_1340976884817017_6856884793537836813_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Fzm3Oig8n0UQ7kNvwEpl3he&_nc_oc=Ado-KopQrDZc5cEUJIn7F3usbyUYScfMLYoqRzmUvAkwPYSzSeIM6dqC07hxT8UKMbc&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=bc_Z1m4OU1nrJWLeJzLmfw&_nc_tpa=Q5bMBQIb1QOsdBPTKjnDuq83FKm-08CS36wW4RDgCvikk_NQg6M2f3sEIb6646p52uGcqBjB3FE-WxkCYQ&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQVgptkkkLHfVGFrauk5h36w0HoID3nhL_kxizH_0XP6lg&oe=6B297337",
+        "likes": 0,
+        "permalink": "https://www.instagram.com/reel/DhAS3mNi4_9/"
       },
-      "engagementRate": 0.02857142857142857
+      "engagementRate": 0.0
     }
   },
   "beta": {
     "today": {
       "activeUsers": {
-        "v": 1,
-        "d1": 0,
+        "v": 0,
+        "d1": 1,
         "d7": 0
       },
       "tasksTickedDone": {
@@ -449,29 +436,8 @@ window.DASHBOARD_DATA = {
       }
     },
     "insights": [],
-    "featureCoverage": [
-      {
-        "label": "Calendar",
-        "value": 0.0
-      },
-      {
-        "label": "Contacts",
-        "value": 0.0
-      },
-      {
-        "label": "Dashboard",
-        "value": 0.0
-      },
-      {
-        "label": "Payments",
-        "value": 0.0
-      },
-      {
-        "label": "Services",
-        "value": 0.0
-      }
-    ],
-    "avgSessionSeconds": 0.0,
+    "featureCoverage": null,
+    "avgSessionSeconds": null,
     "paymentRecordingRate": null,
     "paymentRecordingCounts": {
       "paidTicks": 0,
