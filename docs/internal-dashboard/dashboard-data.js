@@ -1,7 +1,7 @@
 window.DASHBOARD_DATA = {
   "meta": {
-    "todayLabel": "Thursday 17/12/2026",
-    "yesterdayLabel": "Wednesday 16/12/2026",
+    "todayLabel": "Friday 18/12/2026",
+    "yesterdayLabel": "Thursday 17/12/2026",
     "runUsage": {
       "claudeCalls": 0
     }
@@ -29,7 +29,7 @@ window.DASHBOARD_DATA = {
         "d7": 0
       },
       "followersGained": {
-        "v": 2,
+        "v": 1,
         "d1": null,
         "d7": null
       },
@@ -106,9 +106,11 @@ window.DASHBOARD_DATA = {
           "12",
           "14",
           "15",
-          "16"
+          "16",
+          "17"
         ],
         "values": [
+          0,
           0,
           0,
           0,
@@ -176,13 +178,13 @@ window.DASHBOARD_DATA = {
         },
         {
           "channel": "Instagram",
-          "total": 36,
+          "total": 37,
           "week": {
-            "cur": 36,
+            "cur": 37,
             "prev": 35
           },
           "month": {
-            "cur": 36,
+            "cur": 37,
             "prev": null
           }
         }
@@ -242,7 +244,7 @@ window.DASHBOARD_DATA = {
         "d7": null
       },
       "pageFollowersGained": {
-        "v": 1,
+        "v": 0,
         "d1": null,
         "d7": null
       }
@@ -373,7 +375,7 @@ window.DASHBOARD_DATA = {
       "followers": {
         "now": 17,
         "vsYesterday": {
-          "from": 16,
+          "from": 17,
           "to": 17
         },
         "vsLastWeek": {
@@ -388,21 +390,21 @@ window.DASHBOARD_DATA = {
       "status": "on",
       "reason": "Instagram reach is not available with the current Meta permissions.",
       "followers": {
-        "now": 36,
+        "now": 37,
         "vsYesterday": {
-          "from": 35,
-          "to": 36
+          "from": 36,
+          "to": 37
         },
         "vsLastWeek": {
           "from": 35,
-          "to": 36
+          "to": 37
         }
       },
       "bestPost": {
         "comments": 0,
-        "image_url": "https://scontent-dfw5-1.cdninstagram.com/v/t51.71878-15/962250448_1340976884817017_6856884793537836813_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Fzm3Oig8n0UQ7kNvwEpl3he&_nc_oc=Ado-KopQrDZc5cEUJIn7F3usbyUYScfMLYoqRzmUvAkwPYSzSeIM6dqC07hxT8UKMbc&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=bc_Z1m4OU1nrJWLeJzLmfw&_nc_tpa=Q5bMBQIb1QOsdBPTKjnDuq83FKm-08CS36wW4RDgCvikk_NQg6M2f3sEIb6646p52uGcqBjB3FE-WxkCYQ&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQVgptkkkLHfVGFrauk5h36w0HoID3nhL_kxizH_0XP6lg&oe=6B297337",
+        "image_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/959609120_17920090158493492_1059961255412413397_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Ok5MxuJPk9wQ7kNvwEONX0_&_nc_oc=Adp5Y0xULzzTzC5LxGxbuAmkEEu_OrcBwJUcoTzKV0QrVvtsKpioGoBvB0DeFsP-UWU&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=sh0CC-BcS0BOgQZ3RGK2aQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQUiuBVHjlYKUKFC1xNsXBcQAVN74kQecsKhgX9sxJdNyQ&oe=6B2AB692",
         "likes": 0,
-        "permalink": "https://www.instagram.com/reel/DhAS3mNi4_9/"
+        "permalink": "https://www.instagram.com/p/DhCzaHwGyhT/"
       },
       "engagementRate": 0.0
     }
@@ -411,7 +413,7 @@ window.DASHBOARD_DATA = {
     "today": {
       "activeUsers": {
         "v": 0,
-        "d1": 1,
+        "d1": 0,
         "d7": 0
       },
       "tasksTickedDone": {

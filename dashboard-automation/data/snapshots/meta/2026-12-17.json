@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-17",
+  "error": null,
+  "raw": {
+    "ig_best_post": {
+      "comments": 0,
+      "image_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/959609120_17920090158493492_1059961255412413397_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Ok5MxuJPk9wQ7kNvwEONX0_&_nc_oc=Adp5Y0xULzzTzC5LxGxbuAmkEEu_OrcBwJUcoTzKV0QrVvtsKpioGoBvB0DeFsP-UWU&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=sh0CC-BcS0BOgQZ3RGK2aQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQUiuBVHjlYKUKFC1xNsXBcQAVN74kQecsKhgX9sxJdNyQ&oe=6B2AB692",
+      "likes": 0,
+      "permalink": "https://www.instagram.com/p/DhCzaHwGyhT/"
+    },
+    "ig_engagement_rate": 0.0,
+    "ig_followers": 37,
+    "ig_reach": null,
+    "not_available_reasons": {
+      "ig_reach": "Instagram reach needs the instagram_manage_insights permission added to this token.",
+      "page_best_post": "Facebook Page posts/engagement need the pages_read_engagement permission (or Page Public Content Access) actually working for this token - check Meta Business Settings.",
+      "page_engagement_rate": "Facebook Page posts/engagement need the pages_read_engagement permission (or Page Public Content Access) actually working for this token - check Meta Business Settings.",
+      "page_reach": "Facebook Page reach/impressions: the Insights API call did not return a valid metric - needs further investigation."
+    },
+    "page_best_post": null,
+    "page_engagement_rate": null,
+    "page_followers": 17,
+    "page_reach": null
+  },
+  "source": "meta",
+  "status": "ok"
+}
