@@ -1,0 +1,41 @@
+{
+  "actions": [],
+  "date": "2026-12-21",
+  "flagged_deltas": [
+    {
+      "comparison": {
+        "change": -0.14285714285714285,
+        "change_percent": -100.0,
+        "previous_value": 0.14285714285714285,
+        "value": 0
+      },
+      "metric": "new_paid_sign_ups",
+      "reason": "new_paid_sign_ups is down 100.0% vs its 7-day average",
+      "source": "stripe"
+    },
+    {
+      "comparison": {
+        "change": -0.14285714285714285,
+        "change_percent": -100.0,
+        "previous_value": 0.14285714285714285,
+        "value": 0
+      },
+      "metric": "straight_through_payments",
+      "reason": "straight_through_payments is down 100.0% vs its 7-day average",
+      "source": "stripe"
+    },
+    {
+      "comparison": {
+        "change": -0.14285714285714285,
+        "change_percent": -100.0,
+        "previous_value": 0.14285714285714285,
+        "value": 0
+      },
+      "metric": "active_users",
+      "reason": "active_users is down 100.0% vs its 7-day average",
+      "source": "posthog"
+    }
+  ],
+  "status": "error",
+  "view": "business_overview"
+}

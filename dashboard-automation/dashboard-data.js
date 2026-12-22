@@ -1,7 +1,7 @@
 window.DASHBOARD_DATA = {
   "meta": {
-    "todayLabel": "Monday 21/12/2026",
-    "yesterdayLabel": "Sunday 20/12/2026",
+    "todayLabel": "Tuesday 22/12/2026",
+    "yesterdayLabel": "Monday 21/12/2026",
     "runUsage": {
       "claudeCalls": 0
     }
@@ -11,25 +11,25 @@ window.DASHBOARD_DATA = {
       "newTrial": {
         "v": 0,
         "d1": 0,
-        "d7": null
+        "d7": 0
       },
       "newPaid": {
         "v": 0,
         "d1": 0,
-        "d7": null
+        "d7": 1
       },
       "revenue": {
         "v": 0.0,
         "d1": 0.0,
-        "d7": null
+        "d7": 0.0
       },
       "failedPayments": {
         "v": 0,
         "d1": 0,
-        "d7": null
+        "d7": 0
       },
       "followersGained": {
-        "v": 1,
+        "v": 0,
         "d1": null,
         "d7": null
       },
@@ -45,7 +45,7 @@ window.DASHBOARD_DATA = {
       "revenue": {
         "week": {
           "cur": 0.0,
-          "prev": null
+          "prev": 0.0
         },
         "month": {
           "cur": null,
@@ -55,7 +55,7 @@ window.DASHBOARD_DATA = {
       "newTrial": {
         "week": {
           "cur": 0,
-          "prev": null
+          "prev": 0
         },
         "month": {
           "cur": null,
@@ -64,8 +64,8 @@ window.DASHBOARD_DATA = {
       },
       "newPaid": {
         "week": {
-          "cur": 1,
-          "prev": null
+          "cur": 0,
+          "prev": 1
         },
         "month": {
           "cur": null,
@@ -78,7 +78,7 @@ window.DASHBOARD_DATA = {
       "status": "watch",
       "now": 0,
       "vsLW": {
-        "from": null,
+        "from": 0,
         "to": 0
       },
       "vsLM": {
@@ -110,9 +110,11 @@ window.DASHBOARD_DATA = {
           "17",
           "18",
           "19",
-          "20"
+          "20",
+          "21"
         ],
         "values": [
+          0,
           0,
           0,
           0,
@@ -146,7 +148,7 @@ window.DASHBOARD_DATA = {
       "churn": {
         "week": {
           "cur": 0,
-          "prev": null
+          "prev": 0
         },
         "month": {
           "cur": null,
@@ -156,7 +158,7 @@ window.DASHBOARD_DATA = {
       "failedPayments": {
         "week": {
           "cur": 0,
-          "prev": null
+          "prev": 0
         },
         "month": {
           "cur": null,
@@ -175,7 +177,7 @@ window.DASHBOARD_DATA = {
           "total": 18,
           "week": {
             "cur": 18,
-            "prev": null
+            "prev": 16
           },
           "month": {
             "cur": 18,
@@ -187,7 +189,7 @@ window.DASHBOARD_DATA = {
           "total": 39,
           "week": {
             "cur": 39,
-            "prev": null
+            "prev": 35
           },
           "month": {
             "cur": 39,
@@ -205,12 +207,16 @@ window.DASHBOARD_DATA = {
     "website": {
       "status": "watch",
       "reason": "PostHog started tracking the website on 2026-12-16 - too little history yet to judge a direction, not a real problem.",
-      "totalVisitorsSinceLaunch": 2,
+      "totalVisitorsSinceLaunch": 3,
       "totalDwellSeconds": 0,
       "mostVisitedPages": [
         {
           "label": "/",
           "value": 3
+        },
+        {
+          "label": "/beta/",
+          "value": 1
         },
         {
           "label": "/content-hub/",
@@ -222,6 +228,10 @@ window.DASHBOARD_DATA = {
         }
       ],
       "leastVisitedPages": [
+        {
+          "label": "/beta/",
+          "value": 1
+        },
         {
           "label": "/content-hub/",
           "value": 1
@@ -240,12 +250,12 @@ window.DASHBOARD_DATA = {
   "social": {
     "today": {
       "igFollowersGained": {
-        "v": 1,
+        "v": 0,
         "d1": null,
         "d7": null
       },
       "igEngagementRate": {
-        "v": 0.0,
+        "v": null,
         "d1": null,
         "d7": null
       },
@@ -385,7 +395,7 @@ window.DASHBOARD_DATA = {
           "to": 18
         },
         "vsLastWeek": {
-          "from": null,
+          "from": 16,
           "to": 18
         }
       },
@@ -393,26 +403,21 @@ window.DASHBOARD_DATA = {
       "engagementRate": null
     },
     "instagram": {
-      "status": "on",
-      "reason": "Instagram reach is not available with the current Meta permissions.",
+      "status": "watch",
+      "reason": "No Instagram post yesterday.",
       "followers": {
         "now": 39,
         "vsYesterday": {
-          "from": 38,
+          "from": 39,
           "to": 39
         },
         "vsLastWeek": {
-          "from": null,
+          "from": 35,
           "to": 39
         }
       },
-      "bestPost": {
-        "comments": 0,
-        "image_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/958164472_17920450791493492_7806432313556947147_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=9xE7DmhGVIQQ7kNvwE4omTa&_nc_oc=AdrE8XLVQjtrZmYs8VjyrvfIx47XgpywhsQvKP_ExXb3C8Q7i9lugYXmqyhZthO4xjg&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=z-OSo-CobyEDsbMefNTkBw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQXDgmdtVXPfrBdcXjYuRadA9kDmOpafMh1qValhNSKO2Q&oe=6B2EDA6C",
-        "likes": 0,
-        "permalink": "https://www.instagram.com/p/DhKmwGWj2gO/"
-      },
-      "engagementRate": 0.0
+      "bestPost": null,
+      "engagementRate": null
     }
   },
   "beta": {
@@ -420,27 +425,27 @@ window.DASHBOARD_DATA = {
       "activeUsers": {
         "v": 0,
         "d1": 0,
-        "d7": null
+        "d7": 0
       },
       "tasksTickedDone": {
         "v": 0,
         "d1": 0,
-        "d7": null
+        "d7": 0
       },
       "paidTicks": {
         "v": 0,
         "d1": 0,
-        "d7": null
+        "d7": 0
       },
       "clientsAdded": {
         "v": 0,
         "d1": 0,
-        "d7": null
+        "d7": 0
       },
       "linaRemindersSent": {
         "v": 0,
         "d1": 0,
-        "d7": null
+        "d7": 0
       }
     },
     "insights": [],
@@ -452,7 +457,7 @@ window.DASHBOARD_DATA = {
       "tasksCreated": 0
     },
     "linaRemindersSentYesterday": 0,
-    "sessionsPerUserWeekToDate": 3.0,
+    "sessionsPerUserWeekToDate": null,
     "signupButtonClicks": 0,
     "signupButtonClickers": 0,
     "technical": {
