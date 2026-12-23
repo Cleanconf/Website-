@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-22",
+  "month_to_date": {
+    "new_visitors": {
+      "change": null,
+      "change_percent": null,
+      "previous_value": null,
+      "value": null
+    },
+    "signup_button_clickers": {
+      "change": null,
+      "change_percent": null,
+      "previous_value": null,
+      "value": null
+    },
+    "signup_button_clicks": {
+      "change": null,
+      "change_percent": null,
+      "previous_value": null,
+      "value": null
+    }
+  },
+  "source": "website",
+  "today": {
+    "new_visitors": {
+      "vs_last_week": {
+        "change": 1,
+        "change_percent": null,
+        "previous_value": 0,
+        "value": 1
+      },
+      "vs_yesterday": {
+        "change": 1,
+        "change_percent": null,
+        "previous_value": 0,
+        "value": 1
+      }
+    },
+    "signup_button_clickers": {
+      "vs_last_week": {
+        "change": 0,
+        "change_percent": null,
+        "previous_value": 0,
+        "value": 0
+      },
+      "vs_yesterday": {
+        "change": 0,
+        "change_percent": null,
+        "previous_value": 0,
+        "value": 0
+      }
+    },
+    "signup_button_clicks": {
+      "vs_last_week": {
+        "change": 0,
+        "change_percent": null,
+        "previous_value": 0,
+        "value": 0
+      },
+      "vs_yesterday": {
+        "change": 0,
+        "change_percent": null,
+        "previous_value": 0,
+        "value": 0
+      }
+    }
+  },
+  "week_to_date": {
+    "new_visitors": {
+      "change": null,
+      "change_percent": null,
+      "previous_value": null,
+      "value": 1
+    },
+    "signup_button_clickers": {
+      "change": null,
+      "change_percent": null,
+      "previous_value": null,
+      "value": 0
+    },
+    "signup_button_clicks": {
+      "change": null,
+      "change_percent": null,
+      "previous_value": null,
+      "value": 0
+    }
+  }
+}
