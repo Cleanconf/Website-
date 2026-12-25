@@ -1,7 +1,7 @@
 window.DASHBOARD_DATA = {
   "meta": {
-    "todayLabel": "Thursday 24/12/2026",
-    "yesterdayLabel": "Wednesday 23/12/2026",
+    "todayLabel": "Friday 25/12/2026",
+    "yesterdayLabel": "Thursday 24/12/2026",
     "runUsage": {
       "claudeCalls": 0
     }
@@ -29,13 +29,13 @@ window.DASHBOARD_DATA = {
         "d7": 0
       },
       "followersGained": {
-        "v": 1,
+        "v": 0,
         "d1": null,
         "d7": null
       },
       "websiteVisitors": {
         "v": 0,
-        "d1": 1,
+        "d1": 0,
         "d7": 0
       }
     },
@@ -113,9 +113,11 @@ window.DASHBOARD_DATA = {
           "20",
           "21",
           "22",
-          "23"
+          "23",
+          "24"
         ],
         "values": [
+          0,
           0,
           0,
           0,
@@ -193,11 +195,11 @@ window.DASHBOARD_DATA = {
           "total": 40,
           "week": {
             "cur": 40,
-            "prev": 36
+            "prev": 37
           },
           "month": {
             "cur": 40,
-            "prev": 23
+            "prev": 24
           }
         }
       ],
@@ -254,7 +256,7 @@ window.DASHBOARD_DATA = {
   "social": {
     "today": {
       "igFollowersGained": {
-        "v": 1,
+        "v": 0,
         "d1": null,
         "d7": null
       },
@@ -412,19 +414,19 @@ window.DASHBOARD_DATA = {
       "followers": {
         "now": 40,
         "vsYesterday": {
-          "from": 39,
+          "from": 40,
           "to": 40
         },
         "vsLastWeek": {
-          "from": 36,
+          "from": 37,
           "to": 40
         }
       },
       "bestPost": {
         "comments": 0,
-        "image_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/972865429_17920871688493492_8196502452141664651_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=uCGWWKOkvi4Q7kNvwGYF1Go&_nc_oc=AdpVRPQIhG-z0aKIo7LwcpNK2sNsYCLSJj3y26dbGE-J0PK5XyBNyXWpJfkeZK8BepM&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=34R8JzDczi2yTQKuZ1V4-A&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQWaHbsFKl9YqOY1x6C7IF2xkcUUras0DaNtceVu95wyFw&oe=6B32C5EF",
+        "image_url": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958302785_17920954701493492_6257885428620831317_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=3zZt71ECvg8Q7kNvwGMZvcz&_nc_oc=AdrhIV0zN4jeXtChepejPfeEwpF3veAnyJamuNuEVkdLjHHAoAqGeb8nepWL6D7qhUs&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=42n9B1lhxAuRqq9BUmFxYQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQXPATn_iOCQhQoYx07l3ODTuszKuDjvuIA_CQVL9__FNg&oe=6B3411DB",
         "likes": 0,
-        "permalink": "https://www.instagram.com/p/DhTsb48jXcQ/"
+        "permalink": "https://www.instagram.com/p/DhVcXMyHEGG/"
       },
       "engagementRate": 0.0
     }
