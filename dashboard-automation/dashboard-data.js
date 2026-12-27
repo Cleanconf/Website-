@@ -1,7 +1,7 @@
 window.DASHBOARD_DATA = {
   "meta": {
-    "todayLabel": "Saturday 26/12/2026",
-    "yesterdayLabel": "Friday 25/12/2026",
+    "todayLabel": "Sunday 27/12/2026",
+    "yesterdayLabel": "Saturday 26/12/2026",
     "runUsage": {
       "claudeCalls": 0
     }
@@ -87,7 +87,6 @@ window.DASHBOARD_DATA = {
       },
       "trend30d": {
         "labels": [
-          "24",
           "25",
           "26",
           "29",
@@ -114,7 +113,8 @@ window.DASHBOARD_DATA = {
           "22",
           "23",
           "24",
-          "25"
+          "25",
+          "26"
         ],
         "values": [
           0,
@@ -199,7 +199,7 @@ window.DASHBOARD_DATA = {
           },
           "month": {
             "cur": 40,
-            "prev": 25
+            "prev": 26
           }
         }
       ],
@@ -261,7 +261,7 @@ window.DASHBOARD_DATA = {
         "d7": null
       },
       "igEngagementRate": {
-        "v": 12.5,
+        "v": null,
         "d1": null,
         "d7": null
       },
@@ -409,8 +409,8 @@ window.DASHBOARD_DATA = {
       "engagementRate": null
     },
     "instagram": {
-      "status": "on",
-      "reason": "Instagram reach is not available with the current Meta permissions.",
+      "status": "watch",
+      "reason": "No Instagram post yesterday.",
       "followers": {
         "now": 40,
         "vsYesterday": {
@@ -422,13 +422,8 @@ window.DASHBOARD_DATA = {
           "to": 40
         }
       },
-      "bestPost": {
-        "comments": 0,
-        "image_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/976734919_17921041068493492_5381226358559536115_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=USg82SLQhjwQ7kNvwH4hM4M&_nc_oc=Adqs1D8mneaJw40NPH3s_F5YdXqpEjN6EuSs6yIXx4-wSOGnb0sfTvjlfLv-W7uwgpE&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=MzAGAalRnBVeXIgUobPzIQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQUHXGkKhkof5eaUsG5nlJvPhOsx549ernnBeb2jN66NGw&oe=6B356BCE",
-        "likes": 5,
-        "permalink": "https://www.instagram.com/p/DhXNnUlJLLL/"
-      },
-      "engagementRate": 0.125
+      "bestPost": null,
+      "engagementRate": null
     }
   },
   "beta": {
