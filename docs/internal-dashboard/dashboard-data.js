@@ -1,7 +1,7 @@
 window.DASHBOARD_DATA = {
   "meta": {
-    "todayLabel": "Sunday 27/12/2026",
-    "yesterdayLabel": "Saturday 26/12/2026",
+    "todayLabel": "Monday 28/12/2026",
+    "yesterdayLabel": "Sunday 27/12/2026",
     "runUsage": {
       "claudeCalls": 0
     }
@@ -82,12 +82,11 @@ window.DASHBOARD_DATA = {
         "to": 0
       },
       "vsLM": {
-        "from": 0,
+        "from": null,
         "to": 0
       },
       "trend30d": {
         "labels": [
-          "25",
           "26",
           "29",
           "01",
@@ -114,7 +113,8 @@ window.DASHBOARD_DATA = {
           "23",
           "24",
           "25",
-          "26"
+          "26",
+          "27"
         ],
         "values": [
           0,
@@ -187,7 +187,7 @@ window.DASHBOARD_DATA = {
           },
           "month": {
             "cur": 18,
-            "prev": 15
+            "prev": null
           }
         },
         {
@@ -195,11 +195,11 @@ window.DASHBOARD_DATA = {
           "total": 40,
           "week": {
             "cur": 40,
-            "prev": 38
+            "prev": 39
           },
           "month": {
             "cur": 40,
-            "prev": 26
+            "prev": null
           }
         }
       ],
@@ -418,7 +418,7 @@ window.DASHBOARD_DATA = {
           "to": 40
         },
         "vsLastWeek": {
-          "from": 38,
+          "from": 39,
           "to": 40
         }
       },
