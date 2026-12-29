@@ -1,7 +1,7 @@
 window.DASHBOARD_DATA = {
   "meta": {
-    "todayLabel": "Monday 28/12/2026",
-    "yesterdayLabel": "Sunday 27/12/2026",
+    "todayLabel": "Tuesday 29/12/2026",
+    "yesterdayLabel": "Monday 28/12/2026",
     "runUsage": {
       "claudeCalls": 0
     }
@@ -65,7 +65,7 @@ window.DASHBOARD_DATA = {
       "newPaid": {
         "week": {
           "cur": 0,
-          "prev": 1
+          "prev": 0
         },
         "month": {
           "cur": null,
@@ -87,7 +87,6 @@ window.DASHBOARD_DATA = {
       },
       "trend30d": {
         "labels": [
-          "26",
           "29",
           "01",
           "02",
@@ -114,7 +113,8 @@ window.DASHBOARD_DATA = {
           "24",
           "25",
           "26",
-          "27"
+          "27",
+          "28"
         ],
         "values": [
           0,
@@ -261,7 +261,7 @@ window.DASHBOARD_DATA = {
         "d7": null
       },
       "igEngagementRate": {
-        "v": null,
+        "v": 2.5,
         "d1": null,
         "d7": null
       },
@@ -409,8 +409,8 @@ window.DASHBOARD_DATA = {
       "engagementRate": null
     },
     "instagram": {
-      "status": "watch",
-      "reason": "No Instagram post yesterday.",
+      "status": "on",
+      "reason": "Instagram reach is not available with the current Meta permissions.",
       "followers": {
         "now": 40,
         "vsYesterday": {
@@ -422,8 +422,13 @@ window.DASHBOARD_DATA = {
           "to": 40
         }
       },
-      "bestPost": null,
-      "engagementRate": null
+      "bestPost": {
+        "comments": 0,
+        "image_url": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/970859740_17921472438493492_5911369850021747933_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ISv9c-XjnzsQ7kNvwGGG_m5&_nc_oc=AdoAuJ8amC_-55X2_5rFBnN64N8wzp5iQ1LIX1HT4Uh8ouXhss9ZxqAWpfX9EsUzDUk&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=n7Xy5TlB7qo_w8Cy_h3v2A&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQYpHlbYMJ4VDD-Bz8sIXiq9EZjHlD06muQAU6zjP6sFZg&oe=6B3945F4",
+        "likes": 1,
+        "permalink": "https://www.instagram.com/p/Dhf56rNl5CL/"
+      },
+      "engagementRate": 0.025
     }
   },
   "beta": {
