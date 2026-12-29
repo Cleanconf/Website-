@@ -10,6 +10,33 @@
   // agree on what counts as a "join the beta" link.
   var APP_HOSTS = ["app.osoorganised.co.uk", "osorganised.web.app"];
 
+  var FIREBASE_CONFIG = {
+    apiKey: "AIzaSyDqR71CNRHLIF959rRxJWAXEkDoy7dbif0",
+    authDomain: "osorganised-prod.firebaseapp.com",
+    projectId: "osorganised-prod",
+    storageBucket: "osorganised-prod.firebasestorage.app",
+    messagingSenderId: "503328963185",
+    appId: "1:503328963185:web:82ab5261f4cf4b15b5f9d0"
+  };
+
+  // Best-effort save of the sign-up to Firestore. Never blocks or breaks the
+  // WhatsApp handoff below if Firebase isn't loaded yet or the write fails.
+  function saveSignup(name, email, mobile) {
+    try {
+      if (typeof firebase === "undefined") return;
+      if (!firebase.apps.length) firebase.initializeApp(FIREBASE_CONFIG);
+      firebase.firestore().collection("beta_signups").add({
+        name: name,
+        email: email,
+        mobile: mobile,
+        consent: true,
+        createdAt: firebase.firestore.FieldValue.serverTimestamp()
+      });
+    } catch (e) {
+      // Saving is a nice-to-have; the WhatsApp message is the real record.
+    }
+  }
+
   function isAppLink(link) {
     if (!link || !link.href) return false;
     var host = "";
@@ -125,6 +152,7 @@
       var email = form.email.value.trim();
       var mobile = form.mobile.value.trim();
 
+      saveSignup(name, email, mobile);
       waButton.href = buildWhatsAppLink(name, email, mobile);
       formView.hidden = true;
       thanksView.hidden = false;
