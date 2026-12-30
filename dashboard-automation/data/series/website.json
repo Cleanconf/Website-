@@ -3,9 +3,9 @@
     {
       "month": "2026-12",
       "values": {
-        "new_visitors": 1,
-        "signup_button_clickers": 0,
-        "signup_button_clicks": 0
+        "new_visitors": 2,
+        "signup_button_clickers": 1,
+        "signup_button_clicks": 1
       }
     }
   ],

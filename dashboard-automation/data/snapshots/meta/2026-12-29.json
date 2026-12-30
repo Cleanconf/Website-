@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-29",
+  "error": null,
+  "raw": {
+    "ig_best_post": {
+      "comments": 0,
+      "image_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/969590523_2465522890936699_5818936868848598024_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=utQiYMh0wMsQ7kNvwFtVVAo&_nc_oc=AdreBtgxJFo9lZcaaxLsi2K08CZvX4t2nXlKWq_TLOenE28rRocMaWSoIVNXch0n8eY&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=dTuTp6sD7d1TR1LTj8nCXQ&_nc_tpa=Q5bMBQJcFe9VdQIKnwsZKovvcaPf86LB8UMqcdOk2FPwPpfx05ljtT9-6MLdI_45X_Bq83PcVuVDmLpj3g&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQbitZw5rsAe3SGj8XmCvde5J1DbFM5JVT0qutHbV5x5aQ&oe=6B3AAC75",
+      "likes": 1,
+      "permalink": "https://www.instagram.com/reel/DhizMpPh4Sy/"
+    },
+    "ig_engagement_rate": 0.025,
+    "ig_followers": 40,
+    "ig_reach": null,
+    "not_available_reasons": {
+      "ig_reach": "Instagram reach needs the instagram_manage_insights permission added to this token.",
+      "page_best_post": "Facebook Page posts/engagement need the pages_read_engagement permission (or Page Public Content Access) actually working for this token - check Meta Business Settings.",
+      "page_engagement_rate": "Facebook Page posts/engagement need the pages_read_engagement permission (or Page Public Content Access) actually working for this token - check Meta Business Settings.",
+      "page_reach": "Facebook Page reach/impressions: the Insights API call did not return a valid metric - needs further investigation."
+    },
+    "page_best_post": null,
+    "page_engagement_rate": null,
+    "page_followers": 18,
+    "page_reach": null
+  },
+  "source": "meta",
+  "status": "ok"
+}

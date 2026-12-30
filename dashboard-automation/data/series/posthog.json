@@ -16,11 +16,11 @@
     {
       "month": "2026-12",
       "values": {
-        "active_users": 0,
+        "active_users": 3,
         "clients_added": 0,
-        "cta_clicks": 0,
+        "cta_clicks": 5,
         "lina_reminders_sent": 0,
-        "new_trial_sign_ups": 0,
+        "new_trial_sign_ups": 1,
         "paid_ticks": 0,
         "tasks_created": 0,
         "tasks_ticked_done": 0

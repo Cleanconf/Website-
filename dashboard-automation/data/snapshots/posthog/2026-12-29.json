@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-29",
+  "error": null,
+  "raw": {
+    "active_users": 3,
+    "avg_session_seconds": 561.25,
+    "clients_added": 0,
+    "cta_clicks": 5,
+    "device_type_counts": {
+      "Mobile": 29
+    },
+    "feature_coverage_users": {
+      "Calendar": 1,
+      "Contacts": 0,
+      "Dashboard": 0,
+      "Payments": 0,
+      "Services": 0
+    },
+    "hour_of_day_counts": {
+      "12": 24,
+      "13": 2,
+      "17": 3
+    },
+    "lina_reminders_sent": 0,
+    "new_trial_sign_ups": 1,
+    "os_counts": {
+      "iOS": 29
+    },
+    "paid_ticks": 0,
+    "sessions_per_active_user_week_to_date": 1.3,
+    "sign_ups_by_channel": {
+      "unknown": 1
+    },
+    "tasks_created": 0,
+    "tasks_ticked_done": 0
+  },
+  "source": "posthog",
+  "status": "ok"
+}

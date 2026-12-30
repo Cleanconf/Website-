@@ -1,7 +1,7 @@
 window.DASHBOARD_DATA = {
   "meta": {
-    "todayLabel": "Tuesday 29/12/2026",
-    "yesterdayLabel": "Monday 28/12/2026",
+    "todayLabel": "Wednesday 30/12/2026",
+    "yesterdayLabel": "Tuesday 29/12/2026",
     "runUsage": {
       "claudeCalls": 0
     }
@@ -9,12 +9,12 @@ window.DASHBOARD_DATA = {
   "business": {
     "today": {
       "newTrial": {
-        "v": 0,
+        "v": 1,
         "d1": 0,
         "d7": 0
       },
       "newPaid": {
-        "v": 0,
+        "v": 1,
         "d1": 0,
         "d7": 0
       },
@@ -34,9 +34,9 @@ window.DASHBOARD_DATA = {
         "d7": null
       },
       "websiteVisitors": {
-        "v": 0,
+        "v": 1,
         "d1": 0,
-        "d7": 0
+        "d7": 1
       }
     },
     "insights": [],
@@ -54,7 +54,7 @@ window.DASHBOARD_DATA = {
       },
       "newTrial": {
         "week": {
-          "cur": 0,
+          "cur": 1,
           "prev": 0
         },
         "month": {
@@ -64,7 +64,7 @@ window.DASHBOARD_DATA = {
       },
       "newPaid": {
         "week": {
-          "cur": 0,
+          "cur": 1,
           "prev": 0
         },
         "month": {
@@ -82,7 +82,7 @@ window.DASHBOARD_DATA = {
         "to": 0
       },
       "vsLM": {
-        "from": null,
+        "from": 0,
         "to": 0
       },
       "trend30d": {
@@ -114,9 +114,11 @@ window.DASHBOARD_DATA = {
           "25",
           "26",
           "27",
-          "28"
+          "28",
+          "29"
         ],
         "values": [
+          0,
           0,
           0,
           0,
@@ -187,7 +189,7 @@ window.DASHBOARD_DATA = {
           },
           "month": {
             "cur": 18,
-            "prev": null
+            "prev": 15
           }
         },
         {
@@ -199,30 +201,53 @@ window.DASHBOARD_DATA = {
           },
           "month": {
             "cur": 40,
-            "prev": null
+            "prev": 29
           }
         }
       ],
       "usage": {
-        "hourOfDay": null,
-        "device": null,
-        "platform": null
+        "hourOfDay": [
+          {
+            "label": "12:00",
+            "value": 82.8
+          },
+          {
+            "label": "17:00",
+            "value": 10.3
+          },
+          {
+            "label": "13:00",
+            "value": 6.9
+          }
+        ],
+        "device": [
+          {
+            "label": "Mobile",
+            "value": 100.0
+          }
+        ],
+        "platform": [
+          {
+            "label": "iOS",
+            "value": 100.0
+          }
+        ]
       },
       "reason": "On target - nothing needs attention here right now."
     },
     "website": {
       "status": "watch",
       "reason": "PostHog started tracking the website on 2026-12-16 - too little history yet to judge a direction, not a real problem.",
-      "totalVisitorsSinceLaunch": 3,
-      "totalDwellSeconds": 0,
+      "totalVisitorsSinceLaunch": 4,
+      "totalDwellSeconds": 423,
       "mostVisitedPages": [
         {
           "label": "/",
-          "value": 3
+          "value": 5
         },
         {
           "label": "/beta/",
-          "value": 1
+          "value": 2
         },
         {
           "label": "/content-hub/",
@@ -235,10 +260,6 @@ window.DASHBOARD_DATA = {
       ],
       "leastVisitedPages": [
         {
-          "label": "/beta/",
-          "value": 1
-        },
-        {
           "label": "/content-hub/",
           "value": 1
         },
@@ -247,8 +268,12 @@ window.DASHBOARD_DATA = {
           "value": 1
         },
         {
+          "label": "/beta/",
+          "value": 2
+        },
+        {
           "label": "/",
-          "value": 3
+          "value": 5
         }
       ]
     }
@@ -424,9 +449,9 @@ window.DASHBOARD_DATA = {
       },
       "bestPost": {
         "comments": 0,
-        "image_url": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/970859740_17921472438493492_5911369850021747933_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ISv9c-XjnzsQ7kNvwGGG_m5&_nc_oc=AdoAuJ8amC_-55X2_5rFBnN64N8wzp5iQ1LIX1HT4Uh8ouXhss9ZxqAWpfX9EsUzDUk&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=n7Xy5TlB7qo_w8Cy_h3v2A&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQYpHlbYMJ4VDD-Bz8sIXiq9EZjHlD06muQAU6zjP6sFZg&oe=6B3945F4",
+        "image_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/969590523_2465522890936699_5818936868848598024_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=utQiYMh0wMsQ7kNvwFtVVAo&_nc_oc=AdreBtgxJFo9lZcaaxLsi2K08CZvX4t2nXlKWq_TLOenE28rRocMaWSoIVNXch0n8eY&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=dTuTp6sD7d1TR1LTj8nCXQ&_nc_tpa=Q5bMBQJcFe9VdQIKnwsZKovvcaPf86LB8UMqcdOk2FPwPpfx05ljtT9-6MLdI_45X_Bq83PcVuVDmLpj3g&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQbitZw5rsAe3SGj8XmCvde5J1DbFM5JVT0qutHbV5x5aQ&oe=6B3AAC75",
         "likes": 1,
-        "permalink": "https://www.instagram.com/p/Dhf56rNl5CL/"
+        "permalink": "https://www.instagram.com/reel/DhizMpPh4Sy/"
       },
       "engagementRate": 0.025
     }
@@ -434,7 +459,7 @@ window.DASHBOARD_DATA = {
   "beta": {
     "today": {
       "activeUsers": {
-        "v": 0,
+        "v": 3,
         "d1": 0,
         "d7": 0
       },
@@ -460,20 +485,41 @@ window.DASHBOARD_DATA = {
       }
     },
     "insights": [],
-    "featureCoverage": null,
-    "avgSessionSeconds": null,
+    "featureCoverage": [
+      {
+        "label": "Calendar",
+        "value": 33.3
+      },
+      {
+        "label": "Contacts",
+        "value": 0.0
+      },
+      {
+        "label": "Dashboard",
+        "value": 0.0
+      },
+      {
+        "label": "Payments",
+        "value": 0.0
+      },
+      {
+        "label": "Services",
+        "value": 0.0
+      }
+    ],
+    "avgSessionSeconds": 561.25,
     "paymentRecordingRate": null,
     "paymentRecordingCounts": {
       "paidTicks": 0,
       "tasksCreated": 0
     },
     "linaRemindersSentYesterday": 0,
-    "sessionsPerUserWeekToDate": null,
-    "signupButtonClicks": 0,
-    "signupButtonClickers": 0,
+    "sessionsPerUserWeekToDate": 1.3,
+    "signupButtonClicks": 1,
+    "signupButtonClickers": 1,
     "technical": {
       "acceptanceRate": null,
-      "straightThroughRate": null
+      "straightThroughRate": 100.0
     }
   }
 };
