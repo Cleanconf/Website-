@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "date": "2026-12-31",
+  "flagged_deltas": [
+    {
+      "comparison": {
+        "change": -0.14285714285714285,
+        "change_percent": -100.0,
+        "previous_value": 0.14285714285714285,
+        "value": 0
+      },
+      "metric": "new_paid_sign_ups",
+      "reason": "new_paid_sign_ups is down 100.0% vs its 7-day average",
+      "source": "stripe"
+    },
+    {
+      "comparison": {
+        "change": -0.14285714285714285,
+        "change_percent": -100.0,
+        "previous_value": 0.14285714285714285,
+        "value": 0
+      },
+      "metric": "straight_through_payments",
+      "reason": "straight_through_payments is down 100.0% vs its 7-day average",
+      "source": "stripe"
+    },
+    {
+      "comparison": {
+        "change": -0.14285714285714285,
+        "change_percent": -100.0,
+        "previous_value": 0.14285714285714285,
+        "value": 0
+      },
+      "metric": "new_trial_sign_ups",
+      "reason": "new_trial_sign_ups is down 100.0% vs its 7-day average",
+      "source": "posthog"
+    },
+    {
+      "comparison": {
+        "change": -0.7142857142857143,
+        "change_percent": -100.0,
+        "previous_value": 0.7142857142857143,
+        "value": 0
+      },
+      "metric": "cta_clicks",
+      "reason": "cta_clicks is down 100.0% vs its 7-day average",
+      "source": "posthog"
+    },
+    {
+      "comparison": {
+        "change": -0.42857142857142855,
+        "change_percent": -100.0,
+        "previous_value": 0.42857142857142855,
+        "value": 0
+      },
+      "metric": "active_users",
+      "reason": "active_users is down 100.0% vs its 7-day average",
+      "source": "posthog"
+    }
+  ],
+  "status": "error",
+  "view": "business_overview"
+}
