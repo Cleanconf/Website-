@@ -1,7 +1,7 @@
 window.DASHBOARD_DATA = {
   "meta": {
-    "todayLabel": "Friday 01/01/2027",
-    "yesterdayLabel": "Thursday 31/12/2026",
+    "todayLabel": "Saturday 02/01/2027",
+    "yesterdayLabel": "Friday 01/01/2027",
     "runUsage": {
       "claudeCalls": 0
     }
@@ -35,7 +35,7 @@ window.DASHBOARD_DATA = {
       },
       "websiteVisitors": {
         "v": 0,
-        "d1": 1,
+        "d1": 0,
         "d7": 0
       }
     },
@@ -48,8 +48,8 @@ window.DASHBOARD_DATA = {
           "prev": 0.0
         },
         "month": {
-          "cur": null,
-          "prev": null
+          "cur": 0.0,
+          "prev": 0.0
         }
       },
       "newTrial": {
@@ -58,8 +58,8 @@ window.DASHBOARD_DATA = {
           "prev": 0
         },
         "month": {
-          "cur": null,
-          "prev": null
+          "cur": 0,
+          "prev": 0
         }
       },
       "newPaid": {
@@ -68,8 +68,8 @@ window.DASHBOARD_DATA = {
           "prev": 0
         },
         "month": {
-          "cur": null,
-          "prev": null
+          "cur": 0,
+          "prev": 0
         }
       },
       "reason": "Worth keeping an eye on - this has moved a bit off its usual level."
@@ -82,7 +82,7 @@ window.DASHBOARD_DATA = {
         "to": 0
       },
       "vsLM": {
-        "from": null,
+        "from": 0,
         "to": 0
       },
       "trend30d": {
@@ -116,9 +116,11 @@ window.DASHBOARD_DATA = {
           "28",
           "29",
           "30",
-          "31"
+          "31",
+          "01"
         ],
         "values": [
+          0,
           0,
           0,
           0,
@@ -161,8 +163,8 @@ window.DASHBOARD_DATA = {
           "prev": 0
         },
         "month": {
-          "cur": null,
-          "prev": null
+          "cur": 0,
+          "prev": 0
         }
       },
       "failedPayments": {
@@ -171,8 +173,8 @@ window.DASHBOARD_DATA = {
           "prev": 0
         },
         "month": {
-          "cur": null,
-          "prev": null
+          "cur": 0,
+          "prev": 0
         }
       },
       "churnReasons": null,
@@ -191,7 +193,7 @@ window.DASHBOARD_DATA = {
           },
           "month": {
             "cur": 18,
-            "prev": null
+            "prev": 15
           }
         },
         {
@@ -203,7 +205,7 @@ window.DASHBOARD_DATA = {
           },
           "month": {
             "cur": 40,
-            "prev": null
+            "prev": 29
           }
         }
       ],
@@ -265,7 +267,7 @@ window.DASHBOARD_DATA = {
         "d7": null
       },
       "igEngagementRate": {
-        "v": 0.0,
+        "v": null,
         "d1": null,
         "d7": null
       },
@@ -413,8 +415,8 @@ window.DASHBOARD_DATA = {
       "engagementRate": null
     },
     "instagram": {
-      "status": "on",
-      "reason": "Instagram reach is not available with the current Meta permissions.",
+      "status": "watch",
+      "reason": "No Instagram post yesterday.",
       "followers": {
         "now": 40,
         "vsYesterday": {
@@ -426,13 +428,8 @@ window.DASHBOARD_DATA = {
           "to": 40
         }
       },
-      "bestPost": {
-        "comments": 0,
-        "image_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.71878-15/955968751_1194597333017223_348180277760781146_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=EIlk6AGS5B8Q7kNvwHvTUDF&_nc_oc=AdpFsVG6tYefddnXnyWWp3jPNUNwnLIOblxzfHDX2a2BD85snbur5xrC4HaCAh5yw2w&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Qmd7zh6OwDdCgVXTgha0hw&_nc_tpa=Q5bMBQJYd6iKWBiSh5KIyW5GEYqCgunCUsYKIeIM6zmlSfGppc0hFk4ddqd8NvsZgHN0tkgHULwyAFqvpw&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQYmYRYueKStIjYRZIL6B2BDdVv_GJKRbPAGgcW7Ncs3Tg&oe=6B3D33C9",
-        "likes": 0,
-        "permalink": "https://www.instagram.com/reel/DhnaiOlp9gY/"
-      },
-      "engagementRate": 0.0
+      "bestPost": null,
+      "engagementRate": null
     }
   },
   "beta": {
